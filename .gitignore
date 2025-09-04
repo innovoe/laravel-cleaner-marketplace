@@ -2,10 +2,13 @@
 /node_modules
 /public/storage
 /storage/*.key
+
+# envs
 .env
-*.env
 .env.*
+!.env.example
 .env.local
+
 Homestead.yaml
 Homestead.json
 .phpunit.result.cache
