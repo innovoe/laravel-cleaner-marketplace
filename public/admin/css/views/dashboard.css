@@ -1,0 +1,206 @@
+
+td, th {
+    text-align: center !important;
+    vertical-align: middle !important;
+}
+
+h3 {
+    text-transform: none !important;
+}
+
+h4 {
+    text-transform: none !important;
+}
+
+h5 {
+    text-transform: none !important;
+}
+
+h6 {
+    text-transform: none !important;
+    margin-bottom: 0px;
+}
+
+.fa-star, .fa-star-half-full {
+    color: darkorange;
+}
+.form-wizard {
+    border: 1px solid #ddd;
+}
+
+.pt-xs {
+    padding-top: 0px !important;
+}
+
+.pt-xs h5 {
+    margin: 0 0 0 0 !important;
+}
+
+.form-container h5 {
+    margin-bottom: 9px;
+}
+
+.panel {
+    border: 1px solid transparent;
+    border-radius: 4px;
+}
+
+.panel-footer {
+    padding: 15px;
+}
+
+.btn-section {
+    width: 100%;
+    text-align: center;
+}
+
+.modal-body .panel-group {
+    margin-bottom: 5px;
+}
+
+.modal-body .panel-default {
+    border-color: #ddd;
+}
+
+.modal-body .panel-title {
+    width: 100%;
+    height: auto;
+    display: inline-block;
+    vertical-align: middle;
+    padding-top: 6px;
+    padding-bottom: 6px;
+}
+
+.panel-group .panel-title .star-avatar {
+    display: block;
+}
+
+.panel-group .cleaner-img {
+    width: 70px !important;
+}
+
+.panel-group .cleaner-name {
+    width: 100%;
+    font-size: 13px;
+    line-height: 25px !important;
+}
+
+.panel-group .cleaner-ranking {
+    display: block;
+    font-size: 13px;
+    line-height: 25px !important;
+}
+
+.panel-group .ranking-divide {
+    font-size: 13px;
+    line-height: 25px !important;
+}
+
+.panel-group .cleaner-detail {
+    font-size: 13px;
+}
+
+.panel-group .view-operate {
+    cursor: pointer;
+    text-decoration: underline;
+    font-size: 12px;
+}
+
+.panel-group .cleaner-profile {
+    width: 100%;
+    height: auto;
+    display: inline-block;
+}
+
+.panel-group .cleaner-profile span{
+    font-size: 12px;
+}
+
+.panel-group .cleaner-profile .cleaner-back-check {
+    display: block;
+}
+
+.panel-group .pick-cleaner {
+    width: 60%;
+}
+
+/* service item */
+.other-task .featured-box, .service_item {
+    cursor: pointer;
+}
+
+.service_item .active {
+    background-color: #0088cc !important;
+}
+
+.fa-check {
+    font-size: 26px;
+    color: #0088cc;
+    margin-top: 5px;
+}
+
+.cleaner-back-check .fa-times {
+    font-size: 26px;
+    color: red;
+    margin-top: 5px;
+}
+
+#dayWeek .day {
+    padding: 10px;
+    max-height: 60px !important;
+    cursor: pointer;
+}
+
+#dayWeek .day .featured-box{
+    max-height: 60px !important;
+    min-height: 60px !important;
+}
+
+#dayWeek .day .fa-check {
+    font-size: 14px !important;
+}
+
+td.disabled {
+    color: #ccc !important;
+}
+
+td.day {
+    color: #000000 ;
+}
+
+.datepicker table tbody tr td.day.active {
+    background: #0088cc !important;
+}
+
+.loginComment {
+    margin: 15px;
+    background-color: #e4effc;
+    padding: 10px;
+    color: #92ba9e;
+    margin-bottom: 60px !important;
+}
+
+.header-row .summary-parts {
+    margin-top: -10px;
+    margin-bottom: 10px;
+}
+
+.header-row .summary-part {
+    margin-bottom: 10px !important;
+}
+
+.header-row span {
+    font-size: 14px !important;
+    color: #222;
+}
+
+.header-row .sub-summary {
+    padding: 0px !important;
+    margin-top: 6px;
+}
+
+.header-row .btnSummaryMenu {
+    color: #d3d3d3;
+    cursor: pointer;
+    text-decoration: none !important;
+}

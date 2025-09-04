@@ -1,0 +1,47 @@
+
+.help-main {
+    padding: 10px !important;
+}
+
+.help-main .container {
+    max-width: 1050px !important;
+}
+
+.help-main .container button{
+    width: 100%;
+    padding: 30px !important;
+    font-size: 16px !important;
+    margin-bottom: 30px !important;
+    border-width: 1px !important;
+    border-color: #0099E6 !important;
+}
+
+.main .page-header strong {
+    color: white !important;
+}
+
+.btn-line2 {
+    min-height: 105px !important;
+}
+
+/* fileupload */
+.fileupload .uneditable-input .fa {
+    position: absolute;
+    top: 12px;
+    left: 26px;
+}
+
+.fileupload .uneditable-input .fileupload-preview {
+    display: inline-block;
+    float: left;
+    overflow: hidden;
+    padding: 0 0 0 17px;
+    text-overflow: ellipsis;
+    width: 100%;
+}
+
+.fileupload .btn {
+    border-radius: 0;
+}
+
+

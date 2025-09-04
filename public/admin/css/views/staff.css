@@ -1,0 +1,76 @@
+.address-section{
+    position: relative;
+    width: 100%;
+    float: left;
+}
+
+.address-sub-section{
+    float: left;
+    position: relative;
+    width: 48.5%;
+}
+
+.table > thead > tr > th {
+    color: black !important;
+}
+
+.table > tbody > tr > td {
+    vertical-align: middle !important;
+}
+
+.table > tbody > tr > td > a {
+    color: white !important;
+}
+
+.panel-actions .btn-action  {
+    height: 28px !important;
+    width: 80px !important;
+    line-height: 13px !important;
+}
+
+.sub_-title {
+    color: black !important;
+    padding: 10px !important;
+    margin: 10px !important;
+}
+.control-label {
+    color: #000000 !important;
+}
+
+.tall {
+    margin: 22px 0 22px 0 !important;
+}
+
+#filterCleaner {
+    height: 28px !important;
+    padding: 0px 10px !important;
+    margin-right: 10px !important;
+}
+
+.btn-generate {
+    width: 100px !important;
+    height: 34px !important;
+    padding: 3px !important;
+}
+
+.radio-custom {
+    margin-top: 5px !important;
+}
+
+.actions .btn {
+    width: 24px;
+    height: 24px;
+    padding: 1px !important;
+    margin-bottom: 6px !important;
+}
+
+.btn-add, .btn-trash, .btn-edit, .btn-save {
+    width: 32px !important;
+    height: 32px !important;
+    padding: 2px !important;
+    line-height: 24px !important;
+}
+
+.questions .row {
+    margin-bottom: 3px !important;
+}

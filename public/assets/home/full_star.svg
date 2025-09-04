@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   version="1.2"
+   viewBox="0 0 30 30"
+   width="30"
+   height="30"
+   id="svg1"
+   sodipodi:docname="full_star.svg"
+   inkscape:version="1.4.1 (1:1.4.1+202503302257+93de688d07)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <defs
+     id="defs1" />
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="16"
+     inkscape:cx="5.84375"
+     inkscape:cy="17.71875"
+     inkscape:window-width="1920"
+     inkscape:window-height="1003"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg1" />
+  <title
+     id="title1">New Project</title>
+  <style
+     id="style1">
+		.s0 { fill: #0eb37a } 
+		.s1 { fill: #ffffff } 
+	</style>
+  <path
+     style="fill:#4f4f4f;fill-opacity:1;stroke:#b57af2;stroke-width:0;stroke-dasharray:none"
+     d="m 21.940323,22.489553 -1.34417,-4.263765 -5.579028,4.350486 2.7317,1.965668 z"
+     id="path1" />
+  <path
+     id="Shape 00000004503963772281965500000004689748023012954798 "
+     fill-rule="evenodd"
+     class="s1"
+     d="m 20.985467,18.520152 c -1.982139,1.345951 -4.107994,2.620435 -5.940147,4.101529 L 5.99367,28.986124 9.5294711,18.520152 0.33638845,11.872846 H 11.226655 L 14.762456,1.2654437 18.298258,11.872846 h 11.455994 z m -5.657282,3.960098 -0.282865,0.141431 9.051651,6.505874 -2.687208,-8.34449 -5.798714,1.555752 z"
+     style="fill:#0eb37a;fill-opacity:1;stroke-width:1.41432"
+     sodipodi:nodetypes="cccccccccccccccc" />
+  <metadata
+     id="metadata1">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:title>New Project</dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+</svg>

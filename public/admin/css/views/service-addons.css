@@ -1,0 +1,49 @@
+
+.service-image {
+    margin-top: 10px;
+}
+.service-image img{
+    width: 120px;
+    height: 120px;
+    border: 1px solid #aaa ;
+}
+
+.panel-body h4{
+    color: black !important;
+}
+
+.panel-close-action {
+    position: absolute !important;
+    right: 1px !important;
+    top: -2px !important;
+}
+
+.panel-close-action a{
+    color: white !important;
+}
+
+.panel-title #newTitle {
+    color: #0088cc !important;
+}
+
+/* popup dialog */
+.ct-image-upload-popup .jcrop-holder {
+    display: inline-block;
+    background-color: rgba(0, 0, 0, 0) !important;
+}
+
+.ct-image-upload-popup .modal-md{
+    width: 600px;
+}
+
+ .ct-image-upload-popup .modal-body{
+    text-align: center;
+}
+
+.ct-image-upload-popup .ct-preview-img{
+    /* max-height: 567px;
+    max-width: 567px; */
+    width: auto;
+    height: auto;
+    display: block;
+}

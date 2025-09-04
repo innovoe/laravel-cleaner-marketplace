@@ -1,0 +1,27 @@
+.account-content .account-section{
+    width: 100%;
+    display: inline-block;
+    margin-left: 15px;
+    margin-bottom: 25px;
+}
+
+.profile-picture img{
+    width: 70px;
+    height: 70px;
+}
+
+.account-section .heading-primary {
+    text-transform: none;
+    margin-bottom: 5px;
+}
+
+.account-section .section-content {
+    width: 100%;
+    display: inline-block;
+    margin-left: 10px;
+}
+
+.account-section label {
+    color: #1d2127;
+    font-weight: normal;
+}

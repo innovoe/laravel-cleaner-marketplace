@@ -1,0 +1,8 @@
+{
+    "require": {
+        "paypal/rest-api-sdk-php": "^1.14",
+        "barryvdh/laravel-dompdf": "^0.8.5",
+        "laravel/cashier": "^10.3",
+        "cartalyst/stripe-laravel": "2.0.*"
+    }
+}

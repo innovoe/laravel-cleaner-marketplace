@@ -1,0 +1,470 @@
+h3 {
+    text-transform: none !important;
+}
+
+h4 {
+    text-transform: none !important;
+}
+
+h5 {
+    text-transform: none !important;
+}
+
+h6 {
+    text-transform: none !important;
+    margin-bottom: 0px;
+}
+
+.form-wizard {
+    border: 1px solid #ddd;
+}
+
+.pt-xs {
+    padding-top: 0px !important;
+}
+
+.pt-xs h5 {
+    margin: 0 0 0 0 !important;
+}
+
+.form-container h5 {
+    margin-bottom: 9px;
+}
+
+.panel {
+    margin-bottom: 20px;
+    background-color: #ddd;
+    border: 1px solid transparent;
+    border-radius: 4px;
+    -webkit-box-shadow: 0 1px 1px rgba(0,0,0,.05);
+    box-shadow: 0 1px 1px rgba(0,0,0,.05);
+}
+
+.panel-footer {
+    padding: 15px;
+}
+
+.btn-section {
+    width: 100%;
+    text-align: center;
+}
+
+.panel-footer .btn-section .btn-booking-next {
+    width: 70%;
+}
+
+.booking-divide {
+    margin-left: 5px;
+    margin-bottom: 30px;
+    width: 100%;
+    display: inline-block;
+}
+
+.booking-divide label {
+    color: #1d2127;
+}
+
+.booking-divide label.error {
+    color: #B94A48;
+}
+
+.redeem-voucher {
+    text-align: right;
+    font-size: 12px;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.booking-divide .other-task {
+    text-align: center;
+}
+
+.booking-divide .other-task span {
+    font-size: 13px;
+    width: 100%;
+}
+
+.booking-divide .featured-box {
+    height: 70px;
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+
+.booking-divide .featured-box .box-content {
+    border-radius: 8px;
+    border-top-width: 4px;
+    padding: 5px 5px 2px 5px;
+    position: relative;
+    top: -1px;
+}
+
+.booking-divide .week-often {
+    text-align: center;
+    cursor: pointer;
+}
+
+.booking-divide .week-often .box-content {
+    height: 100%;
+    display: block;
+}
+
+.booking-divide .week-often span {
+    font-size: 14px;
+    width: 100%;
+}
+
+.booking-divide .week-often .label {
+    font-size: 11px;
+    width: 100%;
+}
+
+.booking-divide .week-often .checked {
+    width: 100%;
+    margin-top: 10px;
+}
+
+.booking-divide .panel-group {
+    margin-bottom: 0px;
+}
+
+.booking-divide .panel-title {
+    width: 100%;
+    height: auto;
+    display: inline-block;
+    vertical-align: middle;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+.booking-divide .panel-title .star-avatar {
+    display: block;
+}
+
+.booking-divide .cleaner-img {
+    width: 70px !important;
+}
+
+.booking-divide .cleaner-name {
+    width: 100%;
+    font-size: 15px;
+}
+
+.booking-divide .cleaner-ranking {
+    display: block;
+    font-size: 15px;
+}
+
+.booking-divide .ranking-divide {
+    font-size: 15px;
+}
+
+.booking-divide .view-operate {
+    cursor: pointer;
+    text-decoration: underline;
+    font-size: 14px;
+}
+
+.booking-divide .cleaner-profile {
+    width: 100%;
+    height: auto;
+    display: inline-block;
+}
+
+.booking-divide .cleaner-profile .cleaner-back-check {
+    display: block;
+}
+
+.booking-divide .btn-section {
+    width: 100%;
+    text-align: center;
+}
+
+.booking-divide .address-value {
+    text-align: right;
+}
+
+.booking-divide .extra-tasks-value {
+    text-align: right;
+}
+
+.booking-divide .task-name {
+    display: block;
+}
+
+.booking-divide .email-address {
+    text-align: right;
+}
+
+.booking-divide .special-message {
+    text-align: center;
+}
+
+.booking-divide .select-card {
+    width: 100%;
+    text-align: center;
+    display: inline-block;
+}
+
+.booking-divide .expir-control select {
+    border: 1px solid #ccc;
+}
+
+.booking-summary {
+    width: 100%;
+    display: inline-block;
+    border: 1px solid #ddd;
+    padding-left: 5px;
+    padding-right: 5px;
+    padding-top: 10px;
+    padding-bottom: 5px;
+}
+
+.booking-summary {
+    width: 100%;
+    display: inline-block;
+}
+
+.booking-summary .solid {
+    margin: 5px;
+}
+
+.booking-summary .summary-part {
+    width: 100%;
+    display: inline-block;
+}
+
+.summary-part .col-md-8, .summary-part .col-md-4, .summary-part .col-md-12 {
+    padding-left: 5px !important;
+    padding-right: 5px !important;
+}
+
+.booking-summary .summary-value {
+    text-align: right;
+}
+
+.booking-summary span {
+    font-size: 12px;
+}
+
+.modal-body .panel-group {
+    margin-bottom: 5px;
+}
+
+.modal-body .panel-default {
+    border-color: #ddd;
+}
+
+.modal-body .panel-title {
+    width: 100%;
+    height: auto;
+    display: inline-block;
+    vertical-align: middle;
+    padding-top: 6px;
+    padding-bottom: 6px;
+}
+
+.panel-group .panel-title .star-avatar {
+    display: block;
+}
+
+.panel-group .cleaner-img {
+    width: 70px !important;
+}
+
+.panel-group .cleaner-name {
+    width: 100%;
+    font-size: 13px;
+    line-height: 25px !important;
+}
+
+.panel-group .cleaner-ranking {
+    display: block;
+    font-size: 13px;
+    line-height: 25px !important;
+}
+
+.panel-group .ranking-divide {
+    font-size: 13px;
+    line-height: 25px !important;
+}
+
+.panel-group .cleaner-detail {
+    font-size: 13px;
+}
+
+.panel-group .view-operate {
+    cursor: pointer;
+    text-decoration: underline;
+    font-size: 12px;
+}
+
+.panel-group .cleaner-profile {
+    width: 100%;
+    height: auto;
+    display: inline-block;
+}
+
+.panel-group .cleaner-profile span{
+    font-size: 12px;
+}
+
+.panel-group .cleaner-profile .cleaner-back-check {
+    display: block;
+}
+
+.panel-group .pick-cleaner {
+    width: 60%;
+}
+
+/* service item */
+.other-task .featured-box, .service_item {
+    cursor: pointer;
+}
+
+.service_item .active {
+    background-color: #0088cc !important;
+}
+
+.fa-check {
+    font-size: 26px;
+    color: #0088cc;
+    margin-top: 5px;
+}
+
+.cleaner-back-check .fa-times {
+    font-size: 26px;
+    color: red;
+    margin-top: 5px;
+}
+
+#dayWeek .day {
+    padding: 10px;
+    max-height: 60px !important;
+    cursor: pointer;
+}
+
+#dayWeek .day .featured-box{
+    max-height: 60px !important;
+    min-height: 60px !important;
+}
+
+#dayWeek .day .fa-check {
+    font-size: 14px !important;
+}
+
+td.disabled {
+    color: #ccc !important;
+}
+
+td.day {
+    color: #000000 ;
+}
+
+.datepicker table tbody tr td.day.active {
+    background: #0088cc !important;
+}
+
+.loginComment {
+    margin: 15px;
+    background-color: #e4effc;
+    padding: 10px;
+    color: #92ba9e;
+    margin-bottom: 60px !important;
+}
+
+.header-row .summary-parts {
+    margin-top: -10px;
+    margin-bottom: 10px;
+}
+
+.header-row .summary-part {
+    margin-bottom: 10px !important;
+}
+
+.header-row span {
+    font-size: 14px !important;
+    color: #222;
+}
+
+.header-row .sub-summary {
+    padding: 0px !important;
+    margin-top: 6px;
+}
+
+.header-row .btnSummaryMenu {
+    color: #d3d3d3;
+    cursor: pointer;
+    text-decoration: none !important;
+}
+
+
+/**
+ * The CSS shown here will not be introduced in the Quickstart guide, but shows
+ * how you can use CSS to style your Element's container.
+ */
+.StripeElement {
+    box-sizing: border-box;
+
+    height: 40px;
+
+    padding: 10px 12px;
+
+    border: 1px solid transparent;
+    border-radius: 4px;
+    background-color: white;
+
+    box-shadow: 0 1px 3px 0 #e6ebf1;
+    -webkit-transition: box-shadow 150ms ease;
+    transition: box-shadow 150ms ease;
+}
+
+.StripeElement--focus {
+    box-shadow: 0 1px 3px 0 #cfd7df;
+}
+
+.StripeElement--invalid {
+    border-color: #fa755a;
+}
+
+.StripeElement--webkit-autofill {
+    background-color: #fefde5 !important;
+}
+
+#payment-form {
+    padding:  30px !important;
+    /*height: 120px !important;*/
+}
+
+#stripe_payment {
+    padding: 30px !important;
+    border: 1px solid #a4a4a4;
+    background-color: #f5f5f5;
+    height: 120px;
+}
+
+.submit-button {
+
+    border: none;
+    border-radius: 4px;
+    outline: none;
+    text-decoration: none;
+    color: #fff;
+    background: #32325d;
+    white-space: nowrap;
+    display: inline-block;
+    height: 40px;
+    line-height: 40px;
+    padding: 0 14px;
+    box-shadow: 0 4px 6px rgba(50, 50, 93, .11), 0 1px 3px rgba(0, 0, 0, .08);
+    border-radius: 4px;
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 0.025em;
+    text-decoration: none;
+    -webkit-transition: all 150ms ease;
+    transition: all 150ms ease;
+    float: left;
+    margin-left: 12px;
+    margin-top: 28px;
+    cursor:  hand;
+}

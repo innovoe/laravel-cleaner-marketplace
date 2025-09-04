@@ -1,0 +1,566 @@
+<svg version="1.2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 87 86" width="87" height="86">
+	<title>About us</title>
+	<defs>
+		<clipPath clipPathUnits="userSpaceOnUse" id="cp1">
+			<path d="m-263.36-433.55v145.57h-164.33c-20.82 0-37.69 16.88-37.69 37.69v152.28h-174.24c-11.05 0-20-8.95-20-20v-315.54c0-11.05 8.95-20 20-20h356.26c11.04 0 20 8.95 20 20z"/>
+		</clipPath>
+		<clipPath clipPathUnits="userSpaceOnUse" id="cp2">
+			<path d="m-65.39 91.41h-356.26c-11.04 0-20-8.96-20-20v-315.55c0-11.05 8.96-20 20-20h356.26c11.05 0 20 8.95 20 20v315.55c0 11.04-8.95 20-20 20z"/>
+		</clipPath>
+		<clipPath clipPathUnits="userSpaceOnUse" id="cp3">
+			<path d="m960.87 668.42h-1921.74v-489.89h1921.74z"/>
+		</clipPath>
+		<clipPath clipPathUnits="userSpaceOnUse" id="cp4">
+			<path d="m557.72 1077.86h-489.31c-11.04 0-20-8.96-20-20v-190.48c0-11.04 8.96-20 20-20h489.31c11.05 0 20 8.96 20 20v190.48c0 11.04-8.95 20-20 20z"/>
+		</clipPath>
+		<clipPath clipPathUnits="userSpaceOnUse" id="cp5">
+			<path d="m641.01 1330.34h-489.31c-11.05 0-20-8.96-20-20v-190.48c0-11.04 8.95-20 20-20h489.31c11.05 0 20 8.96 20 20v190.48c0 11.04-8.95 20-20 20z"/>
+		</clipPath>
+		<clipPath clipPathUnits="userSpaceOnUse" id="cp6">
+			<path d="m557.72 1582.82h-489.31c-11.04 0-20-8.96-20-20v-190.48c0-11.04 8.96-20 20-20h489.31c11.05 0 20 8.96 20 20v190.48c0 11.04-8.95 20-20 20z"/>
+		</clipPath>
+		<clipPath clipPathUnits="userSpaceOnUse" id="cp7">
+			<path d="m0 2405.9h-959.78v-740.54h959.78z"/>
+		</clipPath>
+		<linearGradient id="g1" x2="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(-32.643,32.642,-32.904,-32.906,553.517,2662.765)">
+			<stop offset="0" stop-color="#4896d1"/>
+			<stop offset=".007" stop-color="#4998d2"/>
+			<stop offset=".26" stop-color="#41b8ea"/>
+			<stop offset=".512" stop-color="#3fc6f1"/>
+			<stop offset=".76" stop-color="#55c8e8"/>
+			<stop offset="1" stop-color="#5ac8e7"/>
+		</linearGradient>
+		<linearGradient id="g2" x2="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(-30.961,0,0,-25.93,530.448,2666.76)">
+			<stop offset="0" stop-color="#fddf00"/>
+			<stop offset=".409" stop-color="#fdbc11"/>
+			<stop offset=".775" stop-color="#f9a31a"/>
+			<stop offset="1" stop-color="#f89b1c"/>
+		</linearGradient>
+		<linearGradient id="g3" x2="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(-34.467,34.467,-11.581,-11.581,527.639,2667.623)">
+			<stop offset="0" stop-color="#ee3f49"/>
+			<stop offset="1" stop-color="#c11e63"/>
+		</linearGradient>
+		<linearGradient id="g4" x2="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(15.422,15.422,-5.265,5.265,500.97,2628.359)">
+			<stop offset="0" stop-color="#319f71"/>
+			<stop offset=".069" stop-color="#2ba670"/>
+			<stop offset=".476" stop-color="#4ab870"/>
+			<stop offset=".801" stop-color="#5dbc6a"/>
+			<stop offset="1" stop-color="#66bd68"/>
+		</linearGradient>
+		<linearGradient id="g5" x2="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0,-184.649,332.243,0,440.9,2687)">
+			<stop offset="0" stop-color="#1a1a1a" stop-opacity=".1"/>
+			<stop offset=".123" stop-color="#212120" stop-opacity=".15"/>
+			<stop offset=".308" stop-color="#353535" stop-opacity=".23"/>
+			<stop offset=".532" stop-color="#575757" stop-opacity=".32"/>
+			<stop offset=".783" stop-color="#838484" stop-opacity=".42"/>
+			<stop offset="1" stop-color="#b3b2b3" stop-opacity=".51"/>
+		</linearGradient>
+	</defs>
+	<style>
+		tspan { white-space:pre } 
+		.s0 { fill: #f3f4f5 } 
+		.t1 { font-size: 18px;line-height: 27px;fill: #929497;font-weight: 400;font-family: "Poppins-Regular", "Poppins" } 
+		.s2 { fill: #0a88ca } 
+		.s3 { fill: #ffffff } 
+		.t4 { font-size: 16px;fill: #0a88ca;font-weight: 400;font-family: "Poppins-Regular", "Poppins" } 
+		.t5 { font-size: 16px;fill: #ffffff;font-weight: 400;font-family: "Poppins-Regular", "Poppins" } 
+		.s6 { fill: #fdd207 } 
+		.t7 { font-size: 53px;line-height: 83px;text-transform: uppercase;fill: #ffffff;font-weight: 700;font-family: "Poppins-Bold", "Poppins" } 
+		.t8 { font-size: 16px;fill: #ffffff;font-weight: 600;font-family: "Poppins-SemiBold", "Poppins" } 
+		.s9 { fill: none;stroke: #ffffff;stroke-miterlimit:10;stroke-width: 1.5 } 
+		.t10 { font-size: 54px;fill: #0a88ca;font-weight: 700;font-family: "Poppins-Bold", "Poppins" } 
+		.t11 { font-size: 16px;fill: #000000;font-weight: 400;font-family: "Poppins-Regular", "Poppins" } 
+		.s12 { fill: #010101 } 
+		.t13 { font-size: 38px;fill: #0a88ca;font-weight: 700;font-family: "Poppins-Bold", "Poppins" } 
+		.t14 { font-size: 18px;line-height: 27px;text-transform: uppercase;fill: #929497;font-weight: 400;font-family: "Poppins-Regular", "Poppins" } 
+		.t15 { font-size: 18px;line-height: 27px;text-transform: uppercase;fill: #404041;font-weight: 600;font-family: "Poppins-SemiBold", "Poppins" } 
+		.s16 { fill: #000000 } 
+		.t17 { font-size: 18px;line-height: 27px;fill: #ffffff;font-weight: 400;font-family: "Poppins-Regular", "Poppins" } 
+		.t18 { font-size: 38px;fill: #ffffff;font-weight: 700;font-family: "Poppins-Bold", "Poppins" } 
+		.t19 { font-size: 24px;line-height: 27px;text-transform: uppercase;fill: #404041;font-weight: 600;font-family: "Poppins-SemiBold", "Poppins" } 
+		.t20 { font-size: 48px;line-height: 27px;text-transform: uppercase;fill: #ffffff;font-weight: 600;font-family: "Poppins-SemiBold", "Poppins" } 
+		.t21 { font-size: 14px;line-height: 27px;fill: #bbbdbf;font-weight: 400;font-family: "Poppins-Regular", "Poppins" } 
+		.s22 { fill: #404041 } 
+		.t23 { font-size: 14px;line-height: 34px;fill: #ffffff;font-weight: 400;font-family: "Poppins-Regular", "Poppins" } 
+		.t24 { font-size: 24px;fill: #ffffff;font-weight: 600;font-family: "Poppins-SemiBold", "Poppins" } 
+		.t25 { font-size: 24px;line-height: 83px;fill: #ffffff;font-weight: 600;font-family: "Poppins-SemiBold", "Poppins" } 
+		.t26 { font-size: 14px;fill: #d0d2d3;font-weight: 400;font-family: "Poppins-Regular", "Poppins" } 
+		.t27 { font-size: 16px;line-height: 34px;fill: #404041;font-weight: 400;font-family: "Poppins-Regular", "Poppins" } 
+		.s28 { fill: none;stroke: #d0d2d3;stroke-miterlimit:10 } 
+		.s29 { fill: #a6a4a4 } 
+		.s30 { fill: #ffffff;stroke: #ffffff;stroke-miterlimit:59.2592573165894;stroke-width: 1.2 } 
+		.s31 { fill: url(#g1) } 
+		.s32 { fill: url(#g2) } 
+		.s33 { fill: url(#g3) } 
+		.s34 { fill: url(#g4) } 
+		.s35 { opacity: .2;fill: #000000 } 
+		.s36 { opacity: .12;fill: #000000 } 
+		.s37 { opacity: .25;fill: #ffffff } 
+		.s38 { fill: url(#g5) } 
+		.t39 { font-size: 18px;line-height: 28px;fill: #404041;font-weight: 600;font-family: "Poppins-SemiBold", "Poppins" } 
+	</style>
+	<g id="Layer 1">
+	</g>
+	<g id="Layer 2">
+		<path id="&lt;Path&gt;" class="s0" d="m960.2 2406.6h-1920v-740.2h1920z"/>
+		<text id="Lorem ipsum dolor sit amet, consectetur adipiscing" style="transform: matrix(1,0,0,1,.223,-321.179)" >
+			<tspan x="0" y="13.3" class="t1">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur </tspan>
+			<tspan x="0" y="40.3" class="t1">pellentesque neque eget diam posuere porta. Quisque ut nulla at nunc </tspan>
+			<tspan x="0" y="67.3" class="t1">vehicula lacinia. Proin adipiscing porta tellus, ut feugiat nibh adipiscing </tspan>
+			<tspan x="0" y="94.3" class="t1">sit amet. In eu justo a felis faucibus ornare vel id metus. Vestibulum ante </tspan>
+			<tspan x="0" y="121.3" class="t1">ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; In </tspan>
+			<tspan x="0" y="148.3" class="t1">eu libero ligula.
+</tspan>
+		</text>
+		<text id="Lorem ipsum dolor sit amet, consectetur adipiscing" style="transform: matrix(1,0,0,1,125.672,-94.964)" >
+			<tspan x="0" y="13.3" class="t1">Lorem ipsum dolor sit amet, consectetur adipiscing elit. </tspan>
+			<tspan x="0" y="40.3" class="t1">Curabitur pellentesque neque eget diam posuere porta.
+</tspan>
+		</text>
+		<g id="&lt;Group&gt;">
+			<path id="&lt;Path&gt;" class="s2" d="m960-957.3h-1920v-98.3h1920z"/>
+		</g>
+		<g id="&lt;Group&gt;">
+			<path id="&lt;Path&gt;" class="s3" d="m475.6-983.2h-97.7c-2.8 0-5-2.3-5-5v-33.6c0-2.7 2.2-5 5-5h97.7c2.8 0 5 2.3 5 5v33.6c0 2.7-2.2 5-5 5z"/>
+			<text id="Sign In
+" style="transform: matrix(1,0,0,1,400.355,-999.311)" >
+				<tspan x="0" y="0" class="t4">Sign In
+</tspan>
+			</text>
+		</g>
+		<g id="&lt;Group&gt;">
+			<g id="&lt;Group&gt;">
+				<path id="&lt;Compound Path&gt;" fill-rule="evenodd" class="s3" d="m658.5-1021.8v33.6c0 2.7-2.2 5-5 5h-148.8c-2.7 0-5-2.3-5-5v-33.6c0-2.7 2.3-5 5-5h148.8c2.8 0 5 2.3 5 5zm-153.8-4c-2.2 0-4 1.8-4 4v33.6c0 2.2 1.8 4 4 4h148.8c2.2 0 4-1.8 4-4v-33.6c0-2.2-1.8-4-4-4z"/>
+			</g>
+			<text id="Book a Clean
+" style="transform: matrix(1,0,0,1,527.164,-999.311)" >
+				<tspan x="0" y="0" class="t5">Book a Clean
+</tspan>
+			</text>
+		</g>
+		<g id="&lt;Group&gt;">
+			<path id="&lt;Path&gt;" class="s6" d="m348.8-983.2h-97.7c-2.8 0-5-2.3-5-5v-33.6c0-2.7 2.2-5 5-5h97.7c2.8 0 5 2.3 5 5v33.6c0 2.7-2.2 5-5 5z"/>
+			<text id="Help
+" style="transform: matrix(1,0,0,1,282.099,-999.311)" >
+				<tspan x="0" y="0" class="t5">Help
+</tspan>
+			</text>
+		</g>
+		<text id="KELLBELL
+" style="transform: matrix(1,0,0,1,-548.794,-987.985)" >
+			<tspan x="-114.3" y="0" class="t7">KELLBELL
+</tspan>
+		</text>
+		<g id="&lt;Group&gt;">
+			<text id="Contact Us
+" style="transform: matrix(1,0,0,1,52.426,-1001.616)" >
+				<tspan x="0" y="0" class="t5">Contact Us
+</tspan>
+			</text>
+			<text id="Home
+" style="transform: matrix(1,0,0,1,-140.806,-1001.616)" >
+				<tspan x="0" y="0" class="t5">Home
+</tspan>
+			</text>
+			<g id="&lt;Group&gt;">
+				<text id="About Us
+" style="transform: matrix(1,0,0,1,-54.545,-1001.616)" >
+					<tspan x="0" y="0" class="t8">About Us
+</tspan>
+				</text>
+				<path id="&lt;Path&gt;" class="s9" d="m-56.2-995h75.5"/>
+			</g>
+		</g>
+		<g id="&lt;Group&gt;">
+			<text id="About Us
+" style="transform: matrix(1,0,0,1,2.233,-760.813)" >
+				<tspan x="-124.4" y="0" class="t10">About Us
+</tspan>
+			</text>
+			<g id="&lt;Group&gt;">
+				<text id="Home
+" style="transform: matrix(1,0,0,1,-70.494,-719.79)" >
+					<tspan x="0" y="0" class="t11">Home
+</tspan>
+				</text>
+				<text id="About Us
+" style="transform: matrix(1,0,0,1,2.173,-719.446)" >
+					<tspan x="0" y="0" class="t11">About Us
+</tspan>
+				</text>
+				<g id="&lt;Group&gt;">
+					<g id="&lt;Group&gt;">
+						<g id="&lt;Group&gt;">
+							<path id="&lt;Path&gt;" class="s12" d="m-9.1-720.8l4.3-4.2c0.1-0.2 0.1-0.4 0-0.6l-4.3-4.2c-0.1-0.2-0.4-0.2-0.5 0-0.2 0.1-0.2 0.4 0 0.5l4 4-4 4q-0.1 0.1-0.1 0.2 0 0.2 0.1 0.3c0.1 0.2 0.4 0.2 0.5 0z"/>
+						</g>
+					</g>
+					<g id="&lt;Group&gt;">
+						<g id="&lt;Group&gt;">
+							<path id="&lt;Path&gt;" class="s12" d="m-14.2-720.8l4.3-4.2c0.1-0.2 0.1-0.4 0-0.6l-4.3-4.2c-0.1-0.2-0.4-0.2-0.5 0-0.2 0.1-0.2 0.4 0 0.5l4 4-4 4q-0.1 0.1-0.1 0.2 0 0.2 0.1 0.3c0.1 0.2 0.4 0.2 0.5 0z"/>
+						</g>
+					</g>
+				</g>
+			</g>
+		</g>
+		<text id="The Most Reliable Cleaning
+Service in Country
+" style="transform: matrix(1,0,0,1,.223,-396.726)" >
+			<tspan x="0" y="0" class="t13">The Most Reliable Cleaning
+</tspan>
+			<tspan x="0" y="45.6" class="t13">Service in Country
+</tspan>
+		</text>
+		<text id="WHO WE ARE
+" style="transform: matrix(1,0,0,1,.223,-441.974)" >
+			<tspan x="0" y="0" class="t14">WHO WE ARE
+</tspan>
+		</text>
+		<g id="&lt;Clip Group&gt;" clip-path="url(#cp1)">
+		</g>
+		<g id="&lt;Clip Group&gt;" clip-path="url(#cp2)">
+		</g>
+		<g id="&lt;Group&gt;">
+			<path id="&lt;Path&gt;" class="s6" d="m31.5-52.3c6.9 0 13.9 0 20.9 0 0-3.4 0-6.8 0-10.2 0-3-2.1-4.7-4.6-4.7-5.3-0.1-10.6-0.1-15.9 0-2.6 0-4 1.5-4.5 3.9-0.1 0.4-0.2 1 0.6 1.1 0.6 0.1 1.1 0.4 1.7 0.7 1.9 1.2 3.3 4 2.7 6.4-0.3 1-0.6 1.9-0.9 2.8z"/>
+			<g id="&lt;Group&gt;">
+				<path id="&lt;Compound Path&gt;" fill-rule="evenodd" class="s12" d="m24.9-49.8c-1.3-0.4-2.5-1-3.4-2-2.1-2.4-2.3-5.6-0.4-8.2 0.8-1.2 2-1.8 3.3-2.3 0.2-0.1 0.5-0.3 0.5-0.5 0.1-2 0.8-3.8 2.4-5.2q0.1-0.1 0.2-0.2c-2.3-1.3-3.5-3.3-3.7-5.9-0.3-2.6-0.7-5.1-1-7.7-0.2-1.7-0.3-3.3-0.5-5-0.2-1.6-0.4-3.1-0.6-4.7-0.2-1.7-0.3-3.4-0.5-5.1q-0.1-0.3-0.1-0.6c-0.2-0.5 0.3-1.3 0.8-1.4 0.9-0.2 1.5 0.2 1.6 1q0.4 3.5 0.8 7c0.2 2.1 0.5 4.2 0.8 6.3 0.2 1.6 0.3 3.2 0.5 4.8 0.2 2.1 0.4 4.1 0.8 6.2 0.4 2 2.3 3.5 4.3 3.6q5.4 0 10.7 0c1.7 0 2.3-1.4 2.2-2.8-0.1-0.4-0.3-0.5-0.8-0.5-1.5 0-3.1 0-4.7 0-1.7 0.1-3.1-1-3.6-2.6-1.4-4.5-2.7-9.1-4.1-13.6-0.6-2-1.1-4.1-1.8-6.1-0.5-1.6 1-3.5 2.6-3.5 1.3 0 2.7 0 4.2 0-0.8-1.4-1.9-2.2-3.2-2.7-1-0.3-2-0.5-3-0.5-2.4-0.1-4.8 0-7.3 0-1.1 0-1.4-0.4-1.5-1.5-0.2-1.5-0.5-3-0.7-4.5-0.2-1.5-0.3-3-0.5-4.6-0.2-1.9-0.5-3.8-0.8-5.8 0-0.5-0.1-1.1-0.1-1.7 0-0.5-0.3-0.7-0.7-0.9q-5-1.8-10.1-3.5c-1.2-0.5-2.4-0.9-3.5-1.4-1.3-0.5-1.9-1.9-1.4-3.2 0.3-0.7 0.5-1.4 0.8-2.1 0.6-1.2 1.7-2 3.5-1.4q5.6 2 11.2 4.1c1.8 0.6 3.6 1.3 5.4 2 1.1 0.5 1.6 1.5 1.7 2.7 0.3 1.9 0.6 3.8 0.8 5.8 0.2 1.5 0.4 3.1 0.5 4.6 0.2 1.5 0.5 3.1 0.7 4.6q0.2 1.5 0.3 3 0.1 0.6 0.2 1.2c1.4 0.2 2.8 0.2 4.2 0.5 3.4 0.9 5.7 3.1 6.7 6.5q1.3 4.5 2.6 8.9c1.6 5.4 3.2 10.7 4.7 16.2 0.3 0.8-0.1 1.9-0.2 2.9 2.3 0 4.8-0.2 6.9 1.8 2 1.9 2.3 4.2 2.1 6.8 1.5 0 3 0 4.4 0 1.5 0 3 0.1 4.4 0 2.6 0 4.5 1 5.7 3.3 0.6 1 1.3 2 1.8 3.1 0.4 0.7 0.5 1.5 0.7 2.4 0 0 0.2 0 0.4 0q3.2 0 6.5 0c1.1 0 2-0.8 2-1.9q0-10.6 0-21.1c-0.1-1.7-0.9-3.1-2.2-4.1-2-1.4-4-2.6-6-4.1-1.5-1.1-2.4-2.6-2.3-4.5 0.1-1.3 0-2.6 0-4-1.2 0-2.4 0-3.7 0 0 1-0.1 2 0 3 0.3 2.6-0.6 4.8-2 6.9-0.9 1.2-1.5 2.6-2.2 3.9-0.1 0.2-0.1 0.5-0.1 0.7q0 5.8 0 11.6c0 0.7-0.2 1.2-0.9 1.5-0.7 0.3-1.6-0.2-1.6-1 0-4.2 0-8.3 0.1-12.5 0-1.4 0.7-2.6 1.5-3.7 0.7-1.2 1.5-2.4 2.2-3.7 0.3-0.5 0.5-1.1 0.5-1.7 0.1-1.6 0.1-3.3 0.1-5-0.9 0-1.6-0.1-2.4 0-1.8 0-3.2-1.4-3.6-2.6q-0.9-2.7 1.3-4.3c0.9-0.8 1.7-1.6 2.6-2.4 1.3-1 2.8-1.4 4.3-1.4 4.8-0.1 9.5-0.1 14.2 0 1.8 0 2.6 1 2.6 2.6q0 2.7 0 5.4c0 1.6-1 2.6-2.7 2.7q-0.9 0-1.8 0c0.2 1.6 0.5 3.2 1.6 4.4 0.6 0.7 1.3 1.3 2.1 1.8 0.7 0.5 0.9 0.8 0.6 1.5-0.4 0.9-0.9 1-1.8 0.6-2.7-1.3-4-3.6-4.7-6.4-0.1-0.6-0.2-1.3-0.3-1.9q-1.7 0-3.4 0c0 1.6 0 3.1 0 4.7 0.1 0.9 0.6 1.4 1.3 1.9 2.1 1.5 4.3 3 6.4 4.5 1.4 1.1 2.2 2.6 2.5 4.3 0.2 1 0.2 2 0.2 3q0 9.5 0 19.1c0 1.3-0.3 2.6-1.4 3.4-0.6 0.5-1.3 0.8-2 1.2q-27.4 0-54.7 0zm50.9-50.4q-4.8 0-9.6 0c-0.6 0-1.2 0.1-1.7 0.3-1.7 0.8-3 2.2-4.2 3.6-0.5 0.5 0 1.5 0.7 1.8 0.3 0 0.7 0.1 1 0.1q6.7 0 13.4 0 0.3 0 0.6-0.1 0-2.9 0-5.7-0.1 0-0.2 0zm-33.2 24.6q-3.1-10.4-6.2-20.8c-1.7 0-3.2 0-4.7 0-0.6 0-0.9 0.1-0.6 0.9 1.8 6.2 3.7 12.4 5.5 18.6 0.3 0.9 0.6 1.6 1.9 1.5 1.3-0.1 2.6 0 3.9 0q0.1-0.1 0.2-0.2zm-11.1 23.3c6.9 0 13.9 0 20.9 0 0-3.4 0-6.8 0-10.2 0-3-2.1-4.7-4.6-4.7-5.3-0.1-10.6-0.1-15.9 0-2.6 0-4 1.5-4.5 3.9-0.1 0.4-0.2 1 0.6 1.1 0.6 0.1 1.1 0.4 1.7 0.7 1.9 1.2 3.3 4 2.7 6.4-0.3 1-0.6 1.9-0.9 2.8zm-6.3-52.2c-0.1-1-0.2-2-0.3-3.1-0.2-1.5-0.4-3.1-0.6-4.6-0.2-1.1-0.3-2.1-0.4-3.2q-0.3-2.3-0.6-4.6c-0.1-1-0.2-2.1-0.4-3.1-0.1-0.6-0.2-1.2-0.9-1.5-1.9-0.6-3.8-1.3-5.7-2q-4.9-1.7-9.9-3.5c-0.5-0.2-0.8-0.2-1 0.4-0.1 0.5-0.4 1-0.6 1.5 0.1 0.1 0.1 0.2 0.2 0.2q4.2 1.5 8.4 3c2.1 0.7 4.2 1.5 6.2 2.2 0.6 0.2 0.9 0.6 1 1.2q0.1 2.2 0.4 4.3c0.3 2.3 0.7 4.7 1 7q0.3 2.9 0.7 5.8 1.3 0 2.5 0zm29.7 52.3c4.4 0 8.8 0 13.1 0 1 0 1.3-0.5 0.8-1.4-0.6-1.2-1.3-2.2-2-3.3-0.7-1.2-1.7-1.6-3-1.6q-4 0-8.1 0-0.4 0-0.8 0c0 2.1 0 4.2 0 6.3zm-28.8-7.8c-2.2-0.2-3.9 1.8-3.9 3.9 0 2 1.6 3.9 4.1 3.9 1.9-0.1 3.8-1.7 3.8-3.9 0-2.2-1.7-4-4-3.9zm54.4-34.6c0-1.8 0-3.6 0-5.4q-1 0-1.9 0c0 1.8 0 3.6 0 5.4q0.9 0 1.9 0z"/>
+				<path id="&lt;Compound Path&gt;" fill-rule="evenodd" class="s12" d="m41.8-123.1c0.1-2.2-0.6-4.4 1.2-6.2 1-0.9 2.2-1 3.4-0.6 1.2 0.4 2.1 1.2 2.2 2.5 0.1 1.4 0.2 2.8 0.2 4.3 1.1 0 2.1 0 3.2 0 1.5-0.1 3.3 1 3.7 2.7 0.2 1.3-0.3 2.9-1.5 3.4-0.7 0.4-1.5 0.6-2.3 0.7-1 0.1-2 0-3.1 0 0 1.2 0 2.3-0.1 3.4 0 1.2-0.4 2.3-1.5 3-2.1 1.4-4.7 0.3-5.2-2.1-0.2-0.8-0.2-1.6-0.2-2.4 0-0.6 0-1.2 0-1.9q-1.9 0-3.6 0c-1.8 0-3.2-1.4-3.4-3.4-0.2-1.5 1.4-3.3 3.1-3.4 0.7 0 1.4 0 2 0q1 0 1.9 0zm2.6-1.4q0 1.1 0 2.2c0 1.1-0.5 1.6-1.7 1.6q-2.1 0-4.3 0-1 0-1.1 0.9c-0.1 0.5 0.6 1.1 1.2 1.1q2.1 0 4.2 0c1.2 0 1.7 0.5 1.7 1.6q0 2.1 0 4.1c0 0.3 0 0.7 0.1 0.8 0.3 0.2 0.7 0.5 1 0.4 0.6-0.1 0.8-0.5 0.8-1.1q0-2.1 0-4.3c0-1.1 0.4-1.5 1.6-1.5 1.4 0 2.8 0 4.3 0 0.3-0.1 0.7-0.3 0.9-0.6 0.2-0.2 0.2-0.8 0-0.9-0.3-0.3-0.7-0.5-1.1-0.5-1.4 0-2.9 0-4.3 0-0.9 0-1.3-0.4-1.4-1.2q0-0.4 0-0.7c0-1.3 0.1-2.6 0-4 0-0.6-0.3-1-1.1-1-0.7 0-0.9 0.4-0.8 1q0 1.1 0 2.1z"/>
+				<path id="&lt;Path&gt;" class="s12" d="m63.2-114.2c0.8 0 1.6 0.1 2.3 0.2 0.8 0.1 1 0.6 0.9 1.2 0 0.6-0.5 1-1.1 1.1-0.7 0-1.4 0-2.1 0 0 0.6 0 1.2 0 1.8 0 0.9-0.5 1.4-1.3 1.4-0.7 0-1.1-0.6-1.1-1.4 0-0.6 0-1.1 0-1.8q-1 0-2 0c-0.8 0-1.3-0.5-1.3-1.2 0-0.8 0.5-1.2 1.3-1.3q0.5 0 1 0c0.3 0 0.6 0 1 0q0-1 0-2c0-0.7 0.5-1.2 1.1-1.2 0.7 0 1.3 0.5 1.3 1.2 0 0.6 0 1.3 0 2z"/>
+				<path id="&lt;Path&gt;" class="s12" d="m35.9-59.8q0-1 0-2.1c0-0.6 0.2-1.1 1-1.2 0.8 0 1.4 0.3 1.4 1.1q0.1 2.3 0 4.6c0 0.6-0.6 1.1-1.3 1.1-0.5 0.1-1.1-0.6-1.1-1.3q0-1.1 0-2.2z"/>
+				<path id="&lt;Path&gt;" class="s12" d="m40.4-59.8q0-1 0-2.1c0.1-0.6 0.2-1.2 1-1.2 0.9 0 1.4 0.4 1.5 1.2q0 2.2-0.1 4.4c0 0.7-0.7 1.3-1.2 1.2-0.6 0-1.1-0.6-1.2-1.3q0-1.1 0-2.2z"/>
+				<path id="&lt;Path&gt;" class="s12" d="m45-59.7q0-1.1 0-2.2c0-0.6 0.2-1.1 0.9-1.2 0.8-0.1 1.4 0.3 1.4 1q0.2 2.4 0 4.7c0 0.6-0.5 1.1-1.2 1.1-0.6 0-1.1-0.5-1.1-1.2-0.1-0.8 0-1.5 0-2.2z"/>
+			</g>
+			<path id="&lt;Path&gt;" class="s6" d="m42.6-75.6q-3.1-10.4-6.2-20.8c-1.7 0-3.2 0-4.7 0-0.6 0-0.9 0.1-0.6 0.9 1.8 6.2 3.7 12.4 5.5 18.6 0.3 0.9 0.6 1.6 1.9 1.5 1.3-0.1 2.6 0 3.9 0q0.1-0.1 0.2-0.2z"/>
+		</g>
+		<text id="Quality Home Cleaning
+" style="transform: matrix(1,0,0,1,125.816,-117.598)" >
+			<tspan x="0" y="0" class="t15">QUALITY HOME CLEANING
+</tspan>
+		</text>
+		<text id="Lorem ipsum dolor sit amet, consectetur adipiscing" style="transform: matrix(1,0,0,1,125.672,41.781)" >
+			<tspan x="0" y="13.3" class="t1">Lorem ipsum dolor sit amet, consectetur adipiscing elit. </tspan>
+			<tspan x="0" y="40.3" class="t1">Curabitur pellentesque neque eget diam posuere porta.
+</tspan>
+		</text>
+		<text id="Expert Cleaner Team
+
+" style="transform: matrix(1,0,0,1,125.205,19.146)" >
+			<tspan x="0" y="0" class="t15">EXPERT CLEANER TEAM
+</tspan>
+		</text>
+		<g id="&lt;Group&gt;">
+			<path id="&lt;Compound Path&gt;" fill-rule="evenodd" class="s16" d="m40.7 49.1c5 1.8 10 3.2 14.8 5.3 4.8 2 7.6 6.1 8.9 11.1 0.2 1.2 0.3 2.4 0.3 3.5 0 4.7 0 9.4 0 14.1 0 1.3-0.5 1.9-1.8 1.9q-29 0-57.9 0c-1.4 0-1.8-0.4-1.8-1.8 0-5.3-0.1-10.5 0.1-15.8 0-2.9 1.2-5.5 2.9-7.9 2.2-3.3 5.4-5.2 9.1-6.4 3.8-1.2 7.6-2.5 11.4-3.8 0.5-0.1 0.6-0.3 0.6-0.7 0-0.5 0-1 0-1.5 0-0.5 0.1-1.2-0.2-1.4-0.6-0.6-1.3-1-2.2-1-4.4 0.1-8.9 0.1-13.3 0.1-0.7 0-1.3-0.1-1.6-0.9-0.3-0.8 0.1-1.4 0.7-1.8 2.5-1.9 3.7-4.5 4.4-7.5 0.1-0.7 0.1-1.5 0.1-2.3 0.1-4.3 0-8.5 0.1-12.7 0-3.6 1.3-6.8 3.3-9.7 1.8-2.6 4.1-4.7 7-6.1 2.1-1 4.4-1.6 6.8-1.8 3.6-0.2 7.1 0.4 10.3 2.1 3.8 2 6.7 5.1 8.4 9.1 0.8 1.9 1.4 3.9 1.4 5.9 0.1 4.4 0.2 8.7 0.2 13-0.1 2.9 0.6 5.5 2.3 7.8 0.7 0.9 1.6 1.6 2.4 2.5 0.4 0.4 0.8 0.7 0.5 1.4q-0.4 1-1.5 1-6.9 0-13.7 0c-1.5 0-2 0.5-2 2q0 1.2 0 2.3zm-20.1-23.2q0-0.2 0-0.4c-0.1-1.1 0.2-1.9 1.2-2.4 0.8-0.5 1.5-1.2 2.3-1.7q3.1-2.2 6.2-4.4c0.4-0.4 1.1-0.6 1.5-0.2 0.4 0.4 0.8 1 0.8 1.5 0.1 2.6 2.4 5 5.2 5 2.6 0 5.2 0 7.9 0.1 0.5 0 1.1 0.3 1.4 0.7 0.3 0.3 0.1 0.9 0.3 1.4 0 0.2 0.2 0.6 0.4 0.6 0.7 0.2 1.4 0.4 2.2 0.5 0-1.8 0.1-3.6 0-5.3-0.1-1.6-0.1-3.2-0.5-4.7-1.3-4.5-4-8-8.2-10.2q-4.2-2.2-9-1.7-2.8 0.3-5.4 1.5c-2.5 1.1-4.4 2.9-6 5.1-1.7 2.2-2.7 4.8-2.9 7.6-0.2 2.6-0.1 5.1-0.1 7.7 0.9-0.2 1.8-0.5 2.7-0.7zm9.6-5.5c-0.2 0.1-0.3 0.2-0.4 0.2q-3.2 2.3-6.3 4.6c-0.1 0.1-0.2 0.4-0.2 0.6q0 1.5 0 3.1c0 2.4-0.1 4.8 0.2 7.2 0.3 2.7 1.8 4.8 4 6.5 2.4 1.9 5.1 2.5 8.1 2 2.4-0.3 4.4-1.5 6-3.1 2.2-2.3 3.1-5.1 3.1-8.3-0.1-1.8 0-3.6 0-5.5q0-0.8 0-1.7c-2.4 0-4.6 0-6.9 0-2.8 0-4.9-1.2-6.5-3.5-0.4-0.6-0.7-1.3-1.1-2.1zm14.4 45.8q0-6.5 0-12.8-2.4-0.8-4.8-1.6-0.3 0.3-0.5 0.6c-1.3 2.1-2.6 4.1-4 6.2-1 1.4-2.1 1-2.7 0-1.4-2.2-2.9-4.3-4.3-6.4-0.2-0.4-0.4-0.4-0.8-0.3-1.1 0.5-2.3 0.9-3.6 1.2-0.5 0.2-0.6 0.4-0.6 0.9q0 5.8 0 11.6 0 0.3 0 0.6c7.1 0 14.2 0 21.3 0zm-28 2.7c0 4.5 0 8.9 0 13.3 1.4 0 2.7 0 4 0q0-3.9 0-7.8c0-1.1 0.5-1.5 1.5-1.5q11.8 0 23.6 0c1.1 0 1.6 0.6 1.6 1.7q0 3.5 0 6.9 0.1 0.4 0.1 0.7 2 0 3.9 0 0-6.7 0-13.3c-11.6 0-23.1 0-34.7 0zm-2.7 13.4c0-8.6 0-17.1 0-25.7-0.3 0.1-0.6 0.2-0.8 0.3q-2.8 1.5-4.7 4c-1.4 2-2.4 4.3-2.5 6.7-0.1 4.6 0 9.3 0 13.9q0 0.4 0 0.8c2.7 0 5.3 0 8 0zm40.2-25.7c0 8.6 0 17.1 0 25.6 2.6 0 5.3 0 7.8 0 0-4.7 0-9.4 0-14 0-2.2-0.6-4.1-1.6-5.9-1.5-2.6-3.5-4.4-6.2-5.7zm-30.8 25.6c7.1 0 14.2 0 21.3 0q0-3.3 0-6.6c-7.1 0-14.2 0-21.3 0 0 2.2 0 4.4 0 6.6zm-2.7-16c0-4 0-7.9 0-12q-2 0.7-4 1.3 0 5.4 0 10.7c1.3 0 2.6 0 4 0zm26.8-11.9q0 6 0 11.9c1.3 0 2.6 0 4 0q0-5.1-0.1-10.2c0-0.2-0.2-0.4-0.4-0.5-1.2-0.4-2.3-0.8-3.5-1.2zm-9.4-7.4c-2.7 0.6-5.3 0.9-8 0 0 0.8-0.1 1.5 0 2.2 0 0.3 0 0.7 0.2 1 1.2 1.8 2.4 3.7 3.7 5.6q0.2-0.2 0.3-0.4 1.8-2.7 3.6-5.4c0.1-0.2 0.2-0.4 0.2-0.5 0-0.8 0-1.6 0-2.5zm12.3-10.9c-1 0.3-2 0.5-2.9 0.7-0.2 0.1-0.5 0.3-0.5 0.5-0.3 1.7-1.1 3.2-2.1 4.6 0 0.1 0 0.2 0 0.2 2.8 0 5.7 0 8.5 0-1.5-1.8-2.4-3.9-3-6zm-32.9 0c-0.4 2.2-1.4 4.1-2.8 6 2.9 0 5.7 0 8.6 0-1.1-1.5-1.8-3.1-2.3-4.8 0-0.2-0.3-0.4-0.5-0.5-0.9-0.2-1.9-0.4-3-0.7zm3.2-2c0-1.8 0-3.5 0-5.3-1.7 0.1-2.7 1.2-2.7 3 0.1 1.2 1.4 2.4 2.7 2.3zm26.8-5.3c0 1.8 0 3.6 0 5.3 1.3 0 2.4-1.1 2.6-2.5 0.2-1.2-0.8-2.3-2.6-2.8z"/>
+			<path id="&lt;Compound Path&gt;" fill-rule="evenodd" class="s16" d="m76.8 22.8q0.6-1.7 1.1-3.4c0.4-1.2 0.7-1.4 1.9-1.4q2.2 0 4.4 0c1.8-0.1 2 0.8 1.7 2.1-0.6 3.1-1.3 6.2-2 9.2-0.9 3.7-1.5 7.5-2.5 11.1-0.7 2.6-0.6 5.3-0.6 7.9 0 1.3-0.6 1.8-1.8 1.8-1.2 0-2.3 0-3.6 0q0 0.5 0 1 0 15.9 0 31.9c0 1.5-0.4 2-1.9 2q-2.3 0-4.5 0c-1.2 0-1.6-0.4-1.6-1.7q0-16.1 0-32.3c0-0.3 0-0.5 0-0.9q-1.8 0-3.6 0c-1.4 0-1.7-0.4-1.7-1.7-0.1-0.6-0.1-1.2 0-1.9 0.2-2.3-0.4-4.5-0.9-6.7-0.8-3.2-1.4-6.5-2.1-9.7q-1-4.2-1.9-8.4c-0.2-0.8-0.4-1.6-0.5-2.4 0-0.8 0.5-1.3 1.3-1.3q8 0 15.9 0c0.8 0 1.3 0.5 1.5 1.2q0.6 1.8 1.2 3.6 0.1 0 0.2 0zm-14.5-2.1c-0.9 0-1.7 0-2.6 0 1.6 7.1 3.1 14.2 4.7 21.4 4.5 0 9 0 13.4 0 0.2 0 0.6-0.3 0.6-0.5 0.3-1 0.5-2.1 0.7-3.1q1.1-4.8 2.2-9.6 0.9-4.1 1.7-8.2-1.3 0-2.7 0-0.1 0.3-0.2 0.7c-0.7 2-1.3 4.1-2 6.1-0.2 0.6-0.6 1.2-1.3 1.2-0.8 0-1.2-0.4-1.4-1.1 0-0.1-0.1-0.3-0.1-0.4q-1-3-2.1-5.9c0-0.3-0.3-0.6-0.5-0.6-0.8-0.1-1.5-0.1-2.3-0.1 0.7 2.9 1.4 5.7 2.2 8.5 0.1 0.4 0 0.7-0.5 0.8-0.7 0.1-1.3 0.3-2 0.5q-1.2-4.9-2.4-9.7c-0.9 0-1.8 0-2.6 0q1 4.2 2.1 8.4c0.1 0.5 0 0.7-0.5 0.8-0.6 0.1-1.2 0.3-2 0.5q-1.2-4.8-2.4-9.7zm10.4 61.6c0-10.8 0-21.5 0-32.1q-1.3 0-2.6 0c0 10.7 0 21.4 0 32.1 0.9 0 1.7 0 2.6 0zm-7.9-34.9q6.7 0 13.2 0 0-1.4 0-2.6-6.6 0-13.2 0c0 0.9 0 1.7 0 2.6z"/>
+			<path id="&lt;Path&gt;" class="s6" d="m62.3 20.7q1.2 4.9 2.4 9.7c0.8-0.2 1.4-0.4 2-0.5 0.5-0.1 0.6-0.3 0.5-0.8q-1.1-4.2-2.1-8.4c0.8 0 1.7 0 2.6 0q1.2 4.8 2.4 9.7c0.7-0.2 1.3-0.4 2-0.5 0.5-0.1 0.6-0.4 0.5-0.8-0.8-2.8-1.5-5.6-2.2-8.5 0.8 0 1.5 0 2.3 0.1 0.2 0 0.5 0.3 0.5 0.6q1.1 2.9 2.1 5.9c0 0.1 0.1 0.3 0.1 0.4 0.2 0.7 0.6 1.1 1.4 1.1 0.7 0 1.1-0.6 1.3-1.2 0.7-2 1.3-4.1 2-6.1q0.1-0.4 0.2-0.7 1.4 0 2.7 0-0.8 4.1-1.7 8.2-1.1 4.8-2.2 9.6c-0.2 1-0.4 2.1-0.7 3.1 0 0.2-0.4 0.5-0.6 0.5-4.4 0-8.9 0-13.4 0-1.6-7.2-3.1-14.3-4.7-21.4 0.9 0 1.7 0 2.6 0z"/>
+		</g>
+		<g id="&lt;Clip Group&gt;" clip-path="url(#cp3)">
+		</g>
+		<text id="Lorem ipsum dolor sit amet, consectetur adipiscing" style="transform: matrix(1,0,0,1,-464.949,394.699)" >
+			<tspan x="34.2" y="13.3" class="t17">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur pellentesque neque eget diam </tspan>
+			<tspan x="18.7" y="40.3" class="t17">posuere porta. Quisque ut nulla at nunc vehicula lacinia. Proin adipiscing porta tellus, ut feugiat nibh </tspan>
+			<tspan x="25.8" y="67.3" class="t17">adipiscing sit amet. In eu justo a felis faucibus ornare vel id  vehicula lacinia. Proin adipiscing porta </tspan>
+			<tspan x="345.2" y="94.3" class="t17">tellus, ut feugiat nibh adipis
+</tspan>
+		</text>
+		<text id="Our Team Will Do Its Best To
+Accommodate Them Rega" style="transform: matrix(1,0,0,1,3.961,307.152)" >
+			<tspan x="-268.5" y="0" class="t18">Our Team Will Do Its Best To
+</tspan>
+			<tspan x="-320" y="45.6" class="t18">Accommodate Them Regardless
+</tspan>
+		</text>
+		<g id="&lt;Group&gt;">
+			<path id="&lt;Path&gt;" class="s6" d="m434.5 770.1h-869.4c-11.1 0-20-9-20-20v-167.7c0-11.1 8.9-20 20-20h869.4c11 0 20 8.9 20 20v167.7c0 11-9 20-20 20z"/>
+			<text id="Years
+in Business
+" style="transform: matrix(1,0,0,1,1.042,698.786)" >
+				<tspan x="-37.6" y="0" class="t19">YEARS
+</tspan>
+				<tspan x="-71.6" y="27" class="t19">IN BUSINESS
+</tspan>
+			</text>
+			<text id="Best
+Cleaners
+" style="transform: matrix(1,0,0,1,268.09,699.291)" >
+				<tspan x="-28.3" y="0" class="t19">BEST
+</tspan>
+				<tspan x="-59.9" y="27" class="t19">CLEANERS
+</tspan>
+			</text>
+			<text id="Happy
+Satisfied Clients
+" style="transform: matrix(1,0,0,1,-239.509,699.315)" >
+				<tspan x="-39.4" y="0" class="t19">HAPPY
+</tspan>
+				<tspan x="-108.5" y="27" class="t19">SATISFIED CLIENTS
+</tspan>
+			</text>
+			<text id="10+
+" style="transform: matrix(1,0,0,1,12.042,652.676)" >
+				<tspan x="-33.6" y="0" class="t20">10</tspan><tspan  y="0" class="t20">+
+</tspan>
+			</text>
+			<text id="150+
+" style="transform: matrix(1,0,0,1,277.09,653.182)" >
+				<tspan x="-49.1" y="0" class="t20">150</tspan><tspan  y="0" class="t20">+
+</tspan>
+			</text>
+			<text id="2000+
+" style="transform: matrix(1,0,0,1,-228.509,653.205)" >
+				<tspan x="-69.7" y="0" class="t20">2000</tspan><tspan  y="0" class="t20">+
+</tspan>
+			</text>
+		</g>
+		<text id="Lorem ipsum dolor sit amet, consectetur adipiscing" style="transform: matrix(1,0,0,1,-660.618,902.762)" >
+			<tspan x="0" y="13.3" class="t1">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur </tspan>
+			<tspan x="0" y="40.3" class="t1">pellentesque neque eget diam posuere porta. Quisque ut nulla at nunc </tspan>
+			<tspan x="0" y="67.3" class="t1">vehicula lacinia. Proin adipiscing porta tellus, ut feugiat nibh adipiscing </tspan>
+			<tspan x="0" y="94.3" class="t1">sit amet. In eu justo a felis faucibus ornare vel id metus. Vestibulum ante </tspan>
+			<tspan x="0" y="121.3" class="t1">ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; In </tspan>
+			<tspan x="0" y="148.3" class="t1">eu libero ligula.
+</tspan>
+			<tspan x="0" y="202.3" class="t1">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur </tspan>
+			<tspan x="0" y="229.3" class="t1">pellentesque neque eget diam posuere porta. Quisque ut nulla at nunc </tspan>
+			<tspan x="0" y="256.3" class="t1">vehicula lacinia. Proin adipiscing porta tellus, ut feugiat nibh adipiscing </tspan>
+			<tspan x="0" y="283.3" class="t1">sit amet. In eu justo a felis faucibus ornare vel id metus. Vestibulum ante </tspan>
+			<tspan x="0" y="310.3" class="t1">ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; In </tspan>
+			<tspan x="0" y="337.3" class="t1">eu libero ligula. Fusce eget metus lorem, ac viverra leo.
+</tspan>
+			<tspan x="0" y="391.3" class="t1">Nullam convallis, arcu vel pellentesque sodales, nisi est varius diam, ac </tspan>
+			<tspan x="0" y="418.3" class="t1">ultrices sem ante quis sem. Proin ultricies volutpat sapien, nec </tspan>
+			<tspan x="0" y="445.3" class="t1">scelerisque ligula mollis lobortis. Consectetur adipiscing elit. Curabitur </tspan>
+			<tspan x="0" y="472.3" class="t1">pellentesque neque eget diam posuere porta. Quisque ut nulla at nunc </tspan>
+			<tspan x="0" y="499.3" class="t1">vehicula lacinia. Proin adipiscing porta tellus, ut feugiat nibh adipiscing </tspan>
+			<tspan x="0" y="526.3" class="t1">sit amet. In eu justo a felis faucibus ornare vel id metus. Vestibulum ante </tspan>
+			<tspan x="0" y="553.3" class="t1">ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; In </tspan>
+			<tspan x="0" y="580.3" class="t1">eu libero ligula. Fusce eget metus lorem, ac viverra leo. Nullam convallis, </tspan>
+			<tspan x="0" y="607.3" class="t1">arcu vel pellentesque sodales, nisi est varius diam, ac ultrices sem ante </tspan>
+			<tspan x="0" y="634.3" class="t1">quis sem. Proin ultricies volutpat sapien, nec scelerisque ligula mollis </tspan>
+			<tspan x="0" y="661.3" class="t1">lobortis.
+</tspan>
+		</text>
+		<text id="Our Business
+" style="transform: matrix(1,0,0,1,-660.618,877.297)" >
+			<tspan x="0" y="0" class="t13">Our Business
+</tspan>
+		</text>
+		<text id="Our Locations
+" style="transform: matrix(1,0,0,1,48.413,1773.642)" >
+			<tspan x="0" y="0" class="t13">Our Locations
+</tspan>
+		</text>
+		<g id="&lt;Clip Group&gt;" clip-path="url(#cp4)">
+		</g>
+		<g id="&lt;Clip Group&gt;" clip-path="url(#cp5)">
+		</g>
+		<g id="&lt;Clip Group&gt;" clip-path="url(#cp6)">
+		</g>
+		<g id="&lt;Clip Group&gt;" clip-path="url(#cp7)">
+		</g>
+		<g id="&lt;Group&gt;">
+			<path id="&lt;Path&gt;" class="s3" d="m960.9 2821h-1920v-56h1920z"/>
+			<text id="© Copyright 2024. All Rights Reserved.
+" style="transform: matrix(1,0,0,1,.905,2799.587)" >
+				<tspan x="-131.1" y="0" class="t21">© Copyright 2024. All Rights Reserved.
+</tspan>
+			</text>
+			<path id="&lt;Path&gt;" class="s22" d="m960.9 2765h-1920v-357.9h1920z"/>
+			<text id="CONTACT US
+ABOUT US
+BECOME A CLEANER
+REDEEM VOUCHE" style="transform: matrix(1,0,0,1,-660.05,2539.493)" >
+				<tspan x="0" y="10.4" class="t23">CONTACT US
+</tspan>
+				<tspan x="0" y="44.4" class="t23">ABOUT US
+</tspan>
+				<tspan x="0" y="78.4" class="t23">BECOME A CLEANER
+</tspan>
+				<tspan x="0" y="112.4" class="t23">REDEEM VOUCHER
+</tspan>
+				<tspan x="0" y="146.4" class="t23">FAQs
+</tspan>
+			</text>
+			<text id="HELP
+PRIVACY POLICY
+TERMS &amp; CONDITIONS
+" style="transform: matrix(1,0,0,1,-166.728,2539.493)" >
+				<tspan x="0" y="10.4" class="t23">HELP
+</tspan>
+				<tspan x="0" y="44.4" class="t23">PRIVACY POLICY
+</tspan>
+				<tspan x="0" y="78.4" class="t23">TERMS &amp; CONDITIONS
+</tspan>
+			</text>
+			<text id="Follow Us
+" style="transform: matrix(1,0,0,1,299.521,2506.082)" >
+				<tspan x="0" y="0" class="t24">Follow Us
+</tspan>
+			</text>
+			<text id="Get in Touch
+" style="transform: matrix(1,0,0,1,-660.89,2507.137)" >
+				<tspan x="0" y="0" class="t25">Get in Touch
+</tspan>
+			</text>
+			<g id="&lt;Group&gt;">
+				<g id="&lt;Group&gt;">
+					<path id="&lt;Compound Path&gt;" fill-rule="evenodd" class="s3" d="m317.1 2551q-1.1 0-2.3 0 0-0.1-0.1-0.1c-0.6-0.1-1.3-0.2-1.9-0.3-1.7-0.3-3.2-0.9-4.6-1.8-1.1-0.8-2.2-1.6-3.1-2.6q-0.8-1-1.5-2c-0.7-0.9-1.2-1.9-1.5-2.9-0.4-1.1-0.7-2.1-0.8-3.2q-0.1-0.4-0.1-0.7 0-1.3 0-2.5 0 0 0-0.1c0.1-0.6 0.2-1.1 0.3-1.7q0.4-2.1 1.4-4 1.4-2.5 3.6-4.3 1.3-1.1 2.7-1.9 1.4-0.6 2.8-1 1.3-0.4 2.8-0.5 0.8-0.1 1.7 0 1.1 0 2.3 0.2c1.5 0.2 2.9 0.8 4.2 1.5q2.6 1.4 4.4 3.6 1.7 2.1 2.6 4.6 0.6 1.7 0.8 3.5c0 0.7 0 1.3 0 2q-0.1 1-0.2 2.1c-0.2 1.4-0.7 2.6-1.3 3.9q-1 1.8-2.4 3.4-1.1 1.3-2.6 2.2c-1.3 0.9-2.7 1.6-4.3 2q-1.1 0.2-2.2 0.5-0.3 0-0.7 0.1zm2.9-20q0-1.5 0-2.9c-1.1 0-2.1-0.1-3.2 0-1 0-1.8 0.4-2.4 1.2q-0.7 1-0.7 2.2 0 1 0 2.1-0.8 0-1.7 0 0 1.5 0 3.1 0.9 0 1.7 0 0 4.3 0 8.5 1.8 0 3.6 0 0-4.3 0-8.5 1.1 0 2.2 0 0.2 0 0.2-0.2 0.1-0.7 0.1-1.4 0.1-0.7 0.2-1.5-1.3 0-2.7 0c0-0.6 0-1.2 0-1.7 0-0.6 0.3-0.9 0.8-0.9q0.9 0 1.9 0z"/>
+				</g>
+				<g id="&lt;Group&gt;">
+					<path id="&lt;Compound Path&gt;" fill-rule="evenodd" class="s3" d="m386.9 2551q-1.2 0-2.3 0-0.1-0.1-0.1-0.1-0.7-0.1-1.4-0.2c-1.2-0.1-2.4-0.6-3.6-1.1q-1.7-0.8-3.2-2-1.3-1.1-2.3-2.4-1.2-1.5-1.9-3.3c-0.5-1.2-0.9-2.5-1-3.8q-0.1-0.4-0.1-0.7 0-1.2 0-2.5 0-0.3 0.1-0.7c0.1-0.8 0.3-1.6 0.5-2.3 0.4-1.6 1.2-3.1 2.1-4.4 0.7-1 1.5-1.9 2.4-2.6 1.1-0.9 2.3-1.7 3.6-2.3 1.2-0.5 2.5-0.9 3.9-1.1q0.5-0.1 1-0.2 0.1 0 0.2 0 0.1 0 0.2 0 0.9 0 1.9 0 0 0.1 0 0.1 0.8 0.1 1.7 0.2c1.2 0.2 2.4 0.6 3.5 1.2q3 1.4 5.1 4 1.6 2 2.5 4.3 0.5 1.5 0.7 3c0.1 0.3 0.1 0.6 0.2 0.9q0 1.2 0 2.3 0 0.1-0.1 0.1-0.1 0.7-0.2 1.5c-0.2 1.3-0.6 2.4-1.1 3.6q-0.9 1.9-2.3 3.4-1.2 1.4-2.7 2.4-1.6 1.1-3.4 1.8c-1 0.4-2.1 0.7-3.3 0.8q-0.3 0-0.6 0.1zm4-7.3q0 0 0 0 1.8 0 3.6 0 0-2.9 0-5.8c0-0.8-0.1-1.7-0.3-2.5-0.3-1-0.9-1.8-1.9-2.3-0.8-0.4-1.6-0.5-2.5-0.4-0.6 0-1.1 0.2-1.6 0.5-0.4 0.3-0.7 0.7-1.1 1.1q0-0.7 0-1.4-1.9 0-3.6 0 0 5.4 0 10.8 1.8 0 3.6 0 0-3.1 0-6.3c0-0.5 0.2-0.9 0.5-1.3 0.5-0.5 1-0.6 1.6-0.6q0.9 0.1 1.3 0.8c0.3 0.5 0.4 1.1 0.4 1.7q0 2.8 0 5.7zm-9.5 0q0.1 0 0.1 0 0-5.3 0-10.6c0-0.2-0.1-0.2-0.3-0.2q-1.6 0-3.2 0-0.1 0-0.1 0 0 5.4 0 10.8 1.8 0 3.5 0zm0.3-14.1c0-0.7-0.3-1.3-0.9-1.6q-0.7-0.4-1.5-0.3-1.2 0.2-1.6 1.2c-0.2 0.7-0.1 1.3 0.4 1.9 0.5 0.5 1.2 0.7 1.9 0.6 0.9-0.2 1.7-1 1.7-1.8z"/>
+					<path id="&lt;Path&gt;" class="s3" d="m385 2521.3q-0.1 0-0.2 0 0.1 0 0.2 0z"/>
+					<path id="&lt;Path&gt;" class="s3" d="m390.9 2543.7q0 0 0 0 0 0 0 0z"/>
+				</g>
+				<g id="&lt;Group&gt;">
+					<path id="&lt;Compound Path&gt;" fill-rule="evenodd" class="s3" d="m365.7 2535q0 1.2 0 2.4-0.1 0.1-0.1 0.3c-0.1 0.6-0.1 1.1-0.3 1.7q-0.4 2-1.4 3.8-1 1.7-2.3 3.1c-0.4 0.5-0.9 0.9-1.3 1.3-0.8 0.6-1.7 1.2-2.6 1.7q-1.5 0.8-3.3 1.2-1.4 0.4-2.9 0.4-1 0.1-2 0c-0.7-0.1-1.4-0.2-2-0.3q-1.3-0.4-2.6-0.9c-1.1-0.4-2-1-2.8-1.7-0.8-0.5-1.6-1.2-2.2-1.9q-0.5-0.6-1-1.2-1.2-1.7-1.9-3.5-0.8-2.1-0.9-4.2c-0.1-1.3 0-2.5 0.2-3.8q0.4-1.8 1.1-3.4 1.4-3.1 4-5.2 1.5-1.3 3.3-2.1 1.9-0.9 4-1.2 0.5-0.1 1-0.2 1.1 0 2.3 0 0.2 0.1 0.4 0.1c0.6 0.1 1.2 0.2 1.7 0.3q2 0.5 3.9 1.5 1.6 0.9 3 2.1c0.5 0.6 1 1.1 1.5 1.7 1 1.3 1.8 2.6 2.3 4.1 0.4 1 0.6 2 0.7 3.1 0.1 0.2 0.2 0.5 0.2 0.8zm-22-5c-0.8 1.8-0.5 3.3 0.9 4.5-0.5 0.1-0.9-0.2-1.4-0.3 0.1 1.7 1 2.8 2.6 3.3q0 0.1 0 0.1-0.7 0-1.3 0.1c0.2 0.7 0.6 1.2 1.2 1.6 0.5 0.4 1.1 0.6 1.9 0.7-1.5 1.1-3.1 1.5-4.9 1.4q0.3 0.2 0.6 0.4c1.7 0.8 3.4 1.3 5.4 1.1 0.8-0.1 1.6-0.3 2.4-0.6q1.9-0.6 3.4-2c0.9-0.9 1.6-1.9 2.1-3.1q0.9-2 0.9-4.2c0-0.1 0-0.3 0.1-0.3 0.3-0.3 0.6-0.6 0.9-0.8 0.2-0.3 0.4-0.6 0.7-0.8-0.7 0.1-1.2 0.3-1.7 0.4 0.2-0.2 0.4-0.5 0.7-0.8q0.3-0.5 0.5-0.9 0-0.1 0-0.1-0.1 0-0.2 0.1-0.8 0.3-1.5 0.6c-0.3 0.1-0.5 0.1-0.7-0.2-0.1-0.1-0.2-0.1-0.2-0.1-0.9-0.7-1.9-0.8-3-0.6-1.4 0.4-2.4 1.8-2.4 3.2 0 0.3 0 0.5 0 0.9-2.8-0.2-5.1-1.4-7-3.6z"/>
+				</g>
+			</g>
+			<g id="&lt;Group&gt;">
+				<g id="&lt;Group&gt;">
+					<g id="&lt;Group&gt;">
+						<g id="&lt;Group&gt;">
+							<path id="&lt;Path&gt;" class="s3" d="m649.9 2614.2h-338.7c-5.5 0-10-4.5-10-10v-26c0-5.6 4.5-10 10-10h338.7c5.5 0 10 4.4 10 10v26c0 5.5-4.5 10-10 10z"/>
+							<text id="Enter your email address
+" style="transform: matrix(1,0,0,1,322.256,2596.016)" >
+								<tspan x="0" y="0" class="t26">Enter your email address
+</tspan>
+							</text>
+						</g>
+					</g>
+				</g>
+				<text id="Go
+" style="transform: matrix(1,0,0,1,624.091,2596.749)" >
+					<tspan x="0" y="0" class="t27">Go
+</tspan>
+				</text>
+				<path id="&lt;Path&gt;" class="s28" d="m610.5 2574.6v33.2"/>
+			</g>
+			<g id="&lt;Group&gt;">
+				<path id="&lt;Path&gt;" class="s16" d="m653.5 2686.9h-159.9c-3.6 0-6.4-2.9-6.4-6.4v-38.4c0-3.6 2.8-6.4 6.4-6.4h159.9c3.6 0 6.4 2.8 6.4 6.4v38.4c0 3.5-2.8 6.4-6.4 6.4z"/>
+				<path id="&lt;Compound Path&gt;" fill-rule="evenodd" class="s29" d="m659.9 2642.1v38.4c0 3.5-2.8 6.4-6.4 6.4h-159.9c-3.6 0-6.4-2.9-6.4-6.4v-38.4c0-3.5 2.8-6.4 6.4-6.4h159.9c3.6 0 6.4 2.9 6.4 6.4zm-166.3-5.4c-3 0-5.4 2.4-5.4 5.4v38.4c0 2.9 2.4 5.3 5.4 5.3h159.9c3 0 5.4-2.4 5.4-5.3v-38.4c0-3-2.4-5.4-5.4-5.4z"/>
+				<path id="&lt;Compound Path&gt;" fill-rule="evenodd" class="s30" d="m547.8 2648.7c0 1-0.2 1.9-0.9 2.6-0.8 0.7-1.7 1.1-2.8 1.1-1.2 0-2-0.4-2.8-1.1-0.8-0.8-1.2-1.7-1.2-2.8 0-1.2 0.4-2.1 1.2-2.9 0.8-0.7 1.6-1.1 2.8-1.1q0.8 0 1.5 0.4c0.5 0.2 0.9 0.5 1.2 0.9l-0.7 0.6c-0.5-0.6-1.1-0.9-2-0.9-0.8 0-1.5 0.3-2 0.9-0.7 0.5-0.9 1.3-0.9 2.2 0 0.9 0.2 1.7 0.9 2.2 0.6 0.5 1.2 0.9 2 0.9 0.9 0 1.5-0.3 2.2-0.9 0.4-0.4 0.6-0.9 0.6-1.6h-2.8v-1h3.7c0 0 0 0.5 0 0.5zm5.9-3.2h-3.5v2.4h3.2v0.9h-3.2v2.5h3.5v1h-4.5v-7.7h4.5zm4.2 6.8h-1v-6.8h-2.2v-0.9h5.4v0.9h-2.2zm5.9 0v-7.7h1v7.7zm4.4 0v-6.8h-2.2v-0.9h5.3v0.9h-2.2v6.8zm13.2-1c-0.8 0.8-1.7 1.2-2.9 1.2-1.1 0-2-0.4-2.8-1.2-0.7-0.8-1.1-1.7-1.1-2.8 0-1.2 0.4-2.1 1.1-2.8 0.8-0.8 1.7-1.2 2.8-1.2 1.2 0 2.1 0.4 2.9 1.2 0.7 0.7 1.1 1.6 1.1 2.8 0 1.1-0.4 2-1.1 2.8zm-4.9-0.6c0.5 0.5 1.3 0.9 2 0.9 0.8 0 1.6-0.3 2.1-0.9 0.5-0.6 0.9-1.3 0.9-2.2 0-0.9-0.3-1.7-0.9-2.2-0.5-0.5-1.3-0.9-2.1-0.9-0.7 0-1.5 0.3-2 0.9-0.5 0.5-0.9 1.3-0.9 2.2 0 0.9 0.3 1.6 0.9 2.2zm7.4 1.6v-7.7h1.2l3.7 6.1v-6.1h1v7.7h-1l-4-6.2v6.2z"/>
+				<path id="&lt;Compound Path&gt;" fill-rule="evenodd" class="s3" d="m579.8 2669.1c0 3.2-2.4 5.5-5.5 5.5-3.1 0-5.5-2.5-5.5-5.5 0-3.2 2.4-5.5 5.5-5.5 3.1 0 5.5 2.1 5.5 5.5zm-2.4-0.2c0-2-1.4-3.3-3.1-3.3-1.7 0-3.1 1.4-3.1 3.3 0 2 1.4 3.4 3.1 3.4 1.7 0 3.1-1.4 3.1-3.4zm-9.5 0.2c0 3.2-2.4 5.5-5.5 5.5-3.1 0-5.5-2.5-5.5-5.5 0-3.2 2.4-5.5 5.5-5.5 3.1 0 5.5 2.1 5.5 5.5zm-2.4-0.2c0-2-1.4-3.3-3.1-3.3-1.7 0-3.1 1.4-3.1 3.3 0 2 1.4 3.4 3.1 3.4 1.7 0 3.1-1.4 3.1-3.4zm-17.3-3.7h7.9c0.2 0.4 0.2 0.9 0.2 1.4 0 1.7-0.6 3.9-2.1 5.4-1.5 1.7-3.3 2.4-5.9 2.4-4.6 0-8.6-3.8-8.6-8.4 0-4.6 4-8.5 8.6-8.5 2.6 0 4.4 1.1 5.8 2.4l-1.7 1.6c-1-0.9-2.4-1.6-4.2-1.6-3.3 0-6 2.6-6 6.1 0 3.4 2.5 6.1 6 6.1 2.2 0 3.4-0.9 4.2-1.6 0.7-0.7 1.2-1.7 1.3-3h-5.5zm58.1 1.8l0.2 0.7-7.2 3c0.6 1.2 1.4 1.7 2.6 1.7 1.3 0 2.1-0.6 2.7-1.5l1.8 1.2c-0.5 0.9-2 2.5-4.5 2.5-3 0-5.3-2.5-5.3-5.5 0-3.4 2.3-5.5 5.1-5.5 2.8 0 4.1 2.1 4.6 3.4zm-7.4 1.8q0 0 0 0zm0 0l4.8-2c-0.2-0.7-1.1-1.2-2-1.2-1.2 0-2.8 1.2-2.8 3.2zm-6-10.7h2.4v16h-2.4zm-3.9 6.6v-0.9h2.3v9.7c0 4-2.3 5.7-5.1 5.7-2.7 0-4.2-1.8-4.9-3.2l2.1-0.9c0.2 0.9 1.3 1.9 2.7 1.9 1.8 0 2.9-1.2 2.9-3.2v-0.8h-0.1c-0.5 0.7-1.6 1.3-2.8 1.3-2.8 0-5.3-2.3-5.3-5.4 0-3 2.6-5.5 5.3-5.5 1.2 0 2.3 0.7 2.9 1.3zm0.1 4.2c0-1.9-1.2-3.3-2.9-3.3-1.7 0-3.1 1.4-3.1 3.3 0 2 1.4 3.4 3.1 3.4 1.7 0 2.9-1.4 2.9-3.4zm33.6-5.9c0 3.1-2.6 5-5.3 5h-3.3v6.1h-2.4v-16h5.7c2.7 0 5.3 1.9 5.3 4.9zm-5.2 2.7c1.7 0 2.7-1.4 2.9-2.8 0-1.1-1.1-2.7-2.9-2.7h-3.4v5.5c0 0 3.4 0 3.4 0zm14.8-2.3c2.7 0 4.8 1.7 5.1 4.5v6.2h-2.3v-1.3h-0.1c-0.7 0.7-1.5 1.5-3.1 1.5-2.1 0-4-1.4-4-3.6 0-2.3 2.3-3.6 4.6-3.6 1 0 2.1 0.4 2.5 0.7v-0.1c-0.2-1.3-1.3-2.1-2.6-2.1-0.9 0-1.7 0.3-2.2 1.2l-2.2-0.9c0.7-1.7 2.5-2.5 4.3-2.5zm2.5 6.3c-0.6-0.3-1.1-0.5-2.2-0.5-1.1 0-2.5 0.4-2.5 1.7 0 1 1.1 1.4 1.9 1.4 1.3 0 2.6-1.1 2.8-2.6zm13.2-5.9l-6.5 15.1h-2.5l2.5-5.4-4.2-9.7h2.5l2.8 6.9h0.2l2.6-6.9zm-24-5.7h2.4v16h-2.4z"/>
+				<g id="&lt;Group&gt;">
+					<path id="&lt;Path&gt;" class="s31" d="m500.5 2645.3c-0.4 0.3-0.5 1-0.5 1.8v28.2c0 0.8 0.2 1.4 0.6 1.8l0.1 0.2 15.9-15.9v-0.3z"/>
+					<path id="&lt;Path&gt;" class="s32" d="m521.7 2666.8l-5.2-5.3v-0.4l5.2-5.2 0.1 0.1 6.3 3.6c1.8 1 1.8 2.7 0 3.7z"/>
+					<path id="&lt;Path&gt;" class="s33" d="m521.8 2666.6l-5.3-5.3-16 16c0.6 0.6 1.5 0.6 2.6 0.1z"/>
+					<path id="&lt;Path&gt;" class="s34" d="m521.8 2655.9l-18.7-10.6c-1.1-0.7-2-0.5-2.6 0.1l16 15.9 5.3-5.4z"/>
+					<path id="&lt;Path&gt;" class="s35" d="m521.7 2666.5l-18.6 10.5c-1 0.6-1.9 0.5-2.5 0l-0.1 0.1 0.1 0.2c0.6 0.5 1.5 0.6 2.5 0z"/>
+					<path id="&lt;Compound Path&gt;" fill-rule="evenodd" class="s36" d="m500.5 2677c-0.3-0.3-0.5-0.8-0.5-1.3 0 0.6 0.2 1 0.5 1.3zm-0.5-1.8v0.1q0 0.2 0 0.4-0.1-0.2 0-0.5zm0.6 1.9v-0.1h-0.1q0 0.1 0.1 0.1zm27.5-14.2l-6.4 3.6 0.1 0.1 6.3-3.6c0.9-0.5 1.3-1.1 1.3-1.7 0 0.6-0.5 1.1-1.3 1.6z"/>
+					<path id="&lt;Path&gt;" class="s37" d="m503.1 2645.4l25 14.2c0.8 0.5 1.3 1 1.3 1.7 0-0.7-0.4-1.3-1.3-1.8l-25-14.2c-1.7-1.1-3.1-0.3-3.1 1.8v0.1c0-1.9 1.4-2.8 3.1-1.8z"/>
+				</g>
+			</g>
+			<g id="&lt;Group&gt;">
+				<path id="&lt;Path&gt;" class="s3" d="m471.6 2680.8c0 2.7-2.2 4.9-4.9 4.9q0 0 0 0h-160.7c-2.7 0-4.9-2.2-4.9-4.9v-39.1c0-2.7 2.2-4.9 4.9-4.9h160.7c2.7 0 4.9 2.2 4.9 4.9q0 0 0 0v39.1z"/>
+				<path id="&lt;Path&gt;" class="s29" d="m466.7 2686.9h-160.7c-3.4 0-6.1-2.7-6.1-6.1v-39.1c0-3.3 2.7-6 6.1-6h160.7c3.3 0 6 2.7 6 6v39.1c0 3.4-2.7 6.1-6 6.1z"/>
+				<path id="&lt;Path&gt;" class="s16" d="m471.6 2680.8c0 2.7-2.2 4.9-4.9 4.9q0 0 0 0h-160.7c-2.7 0-4.9-2.2-4.9-4.9v-39.1c0-2.7 2.2-4.9 4.9-4.9h160.7c2.7 0 4.9 2.2 4.9 4.9q0 0 0 0v39.1z"/>
+				<path id="&lt;Compound Path&gt;" class="s3" d="m338.5 2661c0-4.1 3.4-6.1 3.5-6.2-1.9-2.9-4.9-3.2-5.9-3.3-2.6-0.2-5 1.5-6.3 1.5-1.3 0-3.3-1.4-5.4-1.4-2.7 0-5.3 1.6-6.7 4.1-2.9 5-0.8 12.4 2 16.5 1.4 1.9 3 4.2 5.2 4.1 2-0.1 2.8-1.3 5.3-1.3 2.5 0 3.3 1.3 5.4 1.2 2.3 0 3.7-2 5-4 1.6-2.2 2.3-4.5 2.3-4.6-0.1 0-4.4-1.7-4.4-6.6zm-4.1-12.1c1.1-1.4 1.9-3.3 1.7-5.3-1.6 0.1-3.7 1.1-4.8 2.5-1.1 1.2-2 3.2-1.7 5.1 1.8 0.1 3.6-1 4.8-2.3z"/>
+				<path id="&lt;Path&gt;" class="s38" d="m466.7 2635.7h-86.1l33.7 51.2h52.4c3.3 0 6-2.7 6-6.1v-39.1c0-3.3-2.7-6-6-6z"/>
+				<g id="&lt;Group&gt;">
+					<path id="&lt;Compound Path&gt;" fill-rule="evenodd" class="s3" d="m368.6 2676h-2.9l-1.6-5h-5.5l-1.5 5h-2.8l5.4-17h3.4c0 0 5.5 17 5.5 17zm-4.9-7.1l-1.5-4.5q-0.2-0.6-0.8-3.2h-0.1q-0.2 1.1-0.8 3.2l-1.4 4.5zm19.1 0.8q0 3.1-1.7 5-1.6 1.6-3.8 1.6-2.5 0-3.5-1.8v6.5h-2.8v-13.2q0-2-0.1-4.1h2.4l0.2 2q1.4-2.2 4.2-2.2 2.2 0 3.6 1.7 1.5 1.7 1.5 4.5zm-2.8 0.1q0-1.8-0.8-3-0.9-1.2-2.4-1.2-1 0-1.8 0.7-0.9 0.7-1.1 1.8-0.1 0.4-0.1 0.8v2q0 1.4 0.8 2.3 0.8 0.9 2.1 0.9 1.6 0 2.4-1.2 0.9-1.1 0.9-3.1zm16.9-0.1q0 3.1-1.7 5-1.5 1.6-3.8 1.6-2.4 0-3.5-1.8v6.5h-2.7v-13.2q0-2-0.1-4.1h2.4l0.1 2h0.1q1.3-2.2 4.1-2.2 2.2 0 3.6 1.7 1.5 1.7 1.5 4.5zm-2.8 0.1q0-1.8-0.8-3-0.9-1.2-2.4-1.2-1 0-1.8 0.7-0.8 0.7-1.1 1.8-0.1 0.5-0.1 0.8v2q0 1.4 0.8 2.3 0.8 0.9 2.1 0.9 1.6 0 2.4-1.2 0.9-1.1 0.9-3.1zm18.6 1.4q0 2.2-1.5 3.6-1.7 1.5-4.7 1.5-2.7 0-4.4-1.1l0.7-2.3q1.8 1.1 3.9 1.1 1.5 0 2.4-0.7 0.9-0.7 0.9-1.9 0-1-0.7-1.7-0.8-0.7-2.4-1.3-4.5-1.7-4.5-4.9 0-2.1 1.6-3.4 1.6-1.4 4.2-1.4 2.3 0 3.9 0.8l-0.7 2.2q-1.5-0.7-3.3-0.7-1.4 0-2.3 0.7-0.6 0.6-0.6 1.5 0 1 0.7 1.7 0.7 0.6 2.5 1.3 2.2 0.9 3.3 2.1 1 1.2 1 2.9zm6-5.4v5.9q0 2.3 1.6 2.3 0.8 0 1.2-0.1l0.1 2q-0.8 0.3-2.1 0.4-1.6 0-2.5-1-0.9-1-0.9-3.3v-6.2h-1.8v-2.1h1.8v-2.2l2.6-0.8v3h3v2.1zm16.6 4q0 2.8-1.6 4.6-1.7 1.9-4.5 1.9-2.7 0-4.3-1.8-1.6-1.8-1.6-4.5 0-2.9 1.6-4.7 1.7-1.8 4.5-1.8 2.7 0 4.3 1.8 1.6 1.7 1.6 4.5zm-2.8 0q0-1.7-0.8-2.9-0.8-1.4-2.4-1.4-1.7 0-2.5 1.4-0.7 1.2-0.7 3 0 1.7 0.7 2.9 0.9 1.4 2.5 1.4 1.5 0 2.4-1.5 0.8-1.2 0.8-2.9zm11.7-3.7q-0.4-0.1-0.9-0.1-1.4 0-2.2 1.1-0.7 1-0.7 2.5v6.4h-2.7v-8.4q0-2-0.1-3.9h2.4l0.1 2.4h0.1q0.4-1.2 1.3-2c0.6-0.4 1.3-0.6 2-0.6q0.4 0 0.7 0c0 0 0 2.6 0 2.6zm12.2 3.2q0 0.6-0.1 1.2h-8.2q0.1 1.8 1.2 2.8 1 0.9 2.7 0.9 1.8 0 3.3-0.6l0.4 1.9q-1.7 0.7-4.1 0.7-2.9 0-4.5-1.7-1.6-1.6-1.6-4.5 0-2.7 1.5-4.6 1.6-2 4.3-2 2.6 0 4 2 1.1 1.6 1.1 3.9zm-2.6-0.7q0-1.2-0.5-2.1-0.7-1.2-2.2-1.2-1.4 0-2.2 1.1-0.7 0.9-0.8 2.2h5.7z"/>
+				</g>
+				<g id="&lt;Group&gt;">
+					<path id="&lt;Compound Path&gt;" fill-rule="evenodd" class="s3" d="m357.8 2652.9q-1.1 0-1.9-0.1v-8.2q1.1-0.2 2.3-0.2c3.1 0 4.5 1.6 4.5 4.1 0 2.9-1.7 4.4-4.9 4.4zm0.5-7.4q-0.7 0-1.1 0.1v6.2q0.2 0.1 0.9 0.1c2.1 0 3.2-1.2 3.2-3.4 0-1.9-1-3-3-3zm8.9 7.5c-1.7 0-2.9-1.3-2.9-3.1 0-1.9 1.2-3.2 3-3.2 1.8 0 2.9 1.3 2.9 3.1 0 1.9-1.2 3.2-3 3.2zm0.1-5.3c-1 0-1.6 0.9-1.6 2.2 0 1.2 0.6 2.1 1.6 2.1 0.9 0 1.6-1 1.6-2.2 0-1.2-0.7-2.1-1.6-2.1zm11.1 5.2h-1.2l-0.8-2.7q-0.3-0.9-0.5-1.9c-0.1 0.6-0.3 1.3-0.5 1.9l-0.8 2.7h-1.3l-1.7-6.1h1.3l0.7 2.9q0.3 1 0.4 1.9h0.1q0.1-0.7 0.5-1.9l0.8-2.9h1.1l0.8 2.8q0.3 1.1 0.5 2 0.2-0.9 0.5-2l0.7-2.8h1.3zm8.9 0h-1.4v-3.4q0-1.6-1.2-1.6c-0.8 0-1.3 0.6-1.3 1.4v3.6h-1.4v-4.3q0-0.8 0-1.7h1.1l0.1 0.9c0.4-0.6 1.1-1 2-1 1.2 0 2.1 0.9 2.1 2.5v3.6zm3.7 0h-1.4v-8.8h1.4zm4.8 0.2c-1.7 0-2.9-1.4-2.9-3.2 0-1.8 1.2-3.1 3-3.1 1.8 0 3 1.2 3 3 0 1.9-1.3 3.3-3.1 3.3zm0.1-5.4c-1 0-1.6 0.9-1.6 2.2 0 1.3 0.6 2.2 1.6 2.2 0.9 0 1.6-1 1.6-2.2 0-1.2-0.7-2.2-1.6-2.2zm8.2 5.2l-0.1-0.7q-0.6 0.9-1.8 0.9c-1 0-1.8-0.8-1.8-1.8 0-1.5 1.3-2.3 3.5-2.3v-0.1q0-1.2-1.2-1.2-0.9 0-1.6 0.5l-0.3-0.9q0.9-0.5 2.1-0.5 2.4 0 2.4 2.5v2.2q0 0.9 0.1 1.4c0 0-1.3 0-1.3 0zm-0.1-3c-1.5 0-2.3 0.4-2.3 1.2 0 0.7 0.4 1 0.9 1 0.7 0 1.4-0.6 1.4-1.3zm7.8 3l-0.1-0.9q-0.6 1.1-2 1.1c-1.4 0-2.5-1.3-2.5-3.1 0-1.9 1.1-3.2 2.7-3.2q1.2 0 1.7 0.8v-3.5h1.3v7.2q0 0.9 0.1 1.6h-1.2zm-0.2-3.5c0-0.8-0.6-1.6-1.4-1.6-1 0-1.6 0.9-1.6 2.2 0 1.2 0.6 2 1.5 2 0.9 0 1.5-0.7 1.5-1.6 0 0 0-1 0-1zm9.8 3.7c-1.7 0-2.9-1.3-2.9-3.1 0-1.9 1.2-3.2 3-3.2 1.8 0 3 1.2 3 3.1 0 1.9-1.2 3.2-3.1 3.2zm0.1-5.3c-1 0-1.6 0.9-1.6 2.1 0 1.3 0.6 2.2 1.6 2.2 0.9 0 1.6-1 1.6-2.2 0-1.2-0.7-2.1-1.6-2.1zm10.2 5.1h-1.4v-3.4q0-1.6-1.2-1.6c-0.8 0-1.3 0.7-1.3 1.5v3.5h-1.4v-4.3q0-0.8 0-1.7h1.2v0.9h0.1c0.3-0.6 1.1-1 1.9-1 1.2 0 2.1 1 2.1 2.5zm7.5-5v2.9q0 1.2 0.8 1.2 0.4-0.1 0.6-0.1v1q-0.3 0.2-1 0.2c-1.1 0-1.7-0.6-1.7-2.2v-3h-0.9v-1h0.9v-1.1l1.3-0.4v1.5h1.5v1zm8.6 5h-1.4v-3.4q0-1.6-1.2-1.6c-0.7 0-1.3 0.4-1.3 1.4v3.6h-1.4v-8.8h1.4v3.7q0.7-1 1.8-1c1.3 0 2.1 1 2.1 2.5 0 0 0 3.6 0 3.6zm7.3-2.7h-4.1c0.1 1.2 0.8 1.8 1.9 1.8q0.9 0 1.7-0.3l0.2 1q-0.9 0.3-2 0.3c-1.9 0-3.1-1.1-3.1-3 0-1.9 1.2-3.2 2.9-3.2 1.5 0 2.5 1.1 2.5 2.8q0 0.3 0 0.6zm-1.3-0.9c0-1-0.4-1.6-1.3-1.6-0.8 0-1.4 0.7-1.5 1.6z"/>
+				</g>
+			</g>
+		</g>
+		<path id="&lt;Path&gt;" class="s3" d="m-439.5 2328h1078.4c11 0 20-9 20-20v-459c0-11-9-20-20-20h-1078.4c-11 0-20 9-20 20v459c0 11 9 20 20 20z"/>
+		<text id="Lorem ipsum dolor sit amet, consectetur adipiscing" style="transform: matrix(1,0,0,1,-397.65,1928.464)" >
+			<tspan x="0" y="13.3" class="t1">Lorem ipsum dolor sit amet, </tspan>
+			<tspan x="0" y="40.3" class="t1">consectetur adipiscing elit. 
+</tspan>
+		</text>
+		<text id="In Gaugeng
+" style="transform: matrix(1,0,0,1,-397.505,1905.83)" >
+			<tspan x="0" y="0" class="t15">IN GAUGENG
+</tspan>
+		</text>
+		<text id="Benoni
+Centioin
+johannao
+Pretoria
+Sandron
+Umlonim
+" style="transform: matrix(1,0,0,1,-397.152,2011.556)" >
+			<tspan x="0" y="0" class="t39">Benoni
+</tspan>
+			<tspan x="0" y="28" class="t39">Centioin
+</tspan>
+			<tspan x="0" y="56" class="t39">johannao
+</tspan>
+			<tspan x="0" y="84" class="t39">Pretoria
+</tspan>
+			<tspan x="0" y="112" class="t39">Sandron
+</tspan>
+			<tspan x="0" y="140" class="t39">Umlonim
+</tspan>
+		</text>
+		<text id="Lorem ipsum dolor sit amet, consectetur adipiscing" style="transform: matrix(1,0,0,1,-11.759,1928.464)" >
+			<tspan x="0" y="13.3" class="t1">Lorem ipsum dolor sit amet, </tspan>
+			<tspan x="0" y="40.3" class="t1">consectetur adipiscing elit. 
+</tspan>
+		</text>
+		<text id="In KwaZulu-Natal
+
+" style="transform: matrix(1,0,0,1,-11.615,1905.83)" >
+			<tspan x="0" y="0" class="t15">IN KWAZULU-NATAL
+</tspan>
+		</text>
+		<text id="Benoni
+Centioin
+johannao
+Pretoria
+Sandron
+Umlonim
+" style="transform: matrix(1,0,0,1,-11.261,2011.556)" >
+			<tspan x="0" y="0" class="t39">Benoni
+</tspan>
+			<tspan x="0" y="28" class="t39">Centioin
+</tspan>
+			<tspan x="0" y="56" class="t39">johannao
+</tspan>
+			<tspan x="0" y="84" class="t39">Pretoria
+</tspan>
+			<tspan x="0" y="112" class="t39">Sandron
+</tspan>
+			<tspan x="0" y="140" class="t39">Umlonim
+</tspan>
+			<tspan x="0" y="168" class="t39">Benoni
+</tspan>
+			<tspan x="0" y="196" class="t39">Centioin
+</tspan>
+			<tspan x="0" y="224" class="t39">johannao
+</tspan>
+			<tspan x="0" y="252" class="t39">Pretoria
+</tspan>
+		</text>
+		<text id="Lorem ipsum dolor sit amet, consectetur adipiscing" style="transform: matrix(1,0,0,1,352.578,1928.464)" >
+			<tspan x="0" y="13.3" class="t1">Lorem ipsum dolor sit amet, </tspan>
+			<tspan x="0" y="40.3" class="t1">consectetur adipiscing elit. 
+</tspan>
+		</text>
+		<text id="In Western Cape
+" style="transform: matrix(1,0,0,1,352.723,1905.83)" >
+			<tspan x="0" y="0" class="t15">IN WESTERN CAPE
+</tspan>
+		</text>
+		<text id="Benoni
+Centioin
+johannao
+Pretoria
+Sandron
+Umlonim
+" style="transform: matrix(1,0,0,1,353.077,2011.556)" >
+			<tspan x="0" y="0" class="t39">Benoni
+</tspan>
+			<tspan x="0" y="28" class="t39">Centioin
+</tspan>
+			<tspan x="0" y="56" class="t39">johannao
+</tspan>
+			<tspan x="0" y="84" class="t39">Pretoria
+</tspan>
+			<tspan x="0" y="112" class="t39">Sandron
+</tspan>
+			<tspan x="0" y="140" class="t39">Umlonim
+</tspan>
+		</text>
+	</g>
+</svg>

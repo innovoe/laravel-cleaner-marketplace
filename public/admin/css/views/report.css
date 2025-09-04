@@ -1,0 +1,22 @@
+
+td, th {
+    text-align: center !important;
+    vertical-align: middle !important;
+}
+
+.modal-table {
+    background: transparent;
+    padding: 0;
+    text-align: left;
+    max-width: 1000px;
+    margin: 40px auto;
+    position: relative;
+}
+
+.modal-body .panel-heading {
+    padding: 0px !important;
+}
+
+.export-row {
+    height: 30px !important;
+}

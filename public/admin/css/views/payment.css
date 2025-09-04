@@ -1,0 +1,20 @@
+.table > thead > tr > th {
+    color: black !important;
+}
+
+.table > tbody > tr > td {
+    vertical-align: middle !important;
+}
+
+.table > tbody > tr > td > a {
+    color: white !important;
+}
+
+.table-actions .btn-action {
+    margin: 10px;
+    float: right;
+}
+
+.table-actions h4 {
+    color: #000000;
+}

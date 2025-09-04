@@ -1,0 +1,11 @@
+<svg version="1.2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 30" width="30" height="30">
+	<title>New Project</title>
+	<style>
+		.s0 { fill: #dbdbe4 } 
+		.s1 { fill: #0eb37a } 
+		.s2 { fill: #ffffff } 
+	</style>
+	<path id="Rectangle 00000134962926880305233990000003318531366453452990 " class="s0" d="m0.3 0.2h29.9v29.9h-29.9z"/>
+	<path id="Rectangle 00000044876543712720924350000008132246518786235026 " class="s1" d="m0.3 0.2h15v29.6h-15z"/>
+	<path id="Shape 00000131362776327819300620000011855054010791946398 " fill-rule="evenodd" class="s2" d="m19.3 17.4l-4 2.8-6.6 4.6 2.5-7.4-6.5-4.7h8.1l2.1-7.5 2.5 7.5h8.1zm-4 2.8l4.6-1.2 1.9 5.9z"/>
+</svg>

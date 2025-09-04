@@ -1,0 +1,808 @@
+.account-content .account-section{
+    width: 100%;
+    display: inline-block;
+    margin-left: 15px;
+    margin-bottom: 5px;
+}
+.account-content .tab-pane{
+    /*background-color: #f5f5f5;*/
+}
+
+.tab-pane select {
+    height: 30px !important;
+}
+
+.account-content .panel-title{
+    font-size:16px;
+}
+
+.panel-heading a {
+    padding: 15px 0px;
+    font-size: 1em;
+    font-weight: 600;
+}
+
+.account-content .panel-body {
+    -webkit-box-shadow: none;
+}
+
+.account-content .panel-heading {
+    border-bottom: none;
+}
+
+.profile-picture{
+    cursor: pointer;
+}
+
+.profile-picture img{
+    width: 70px;
+    height: 70px;
+}
+
+.account-section .heading-primary {
+    text-transform: none;
+    margin-bottom: 5px;
+}
+
+.account-section .section-content {
+    width: 100%;
+    display: inline-block;
+    margin-left: 10px;
+}
+
+.account-section label {
+    color: #1d2127;
+    font-weight: normal;
+}
+
+.account-section .btn-section {
+    display: inline-block;
+    width: 100%;
+    text-align: center;
+}
+
+.account-section .select-card {
+    display: inline-block;
+    width: 100%;
+    text-align: center;
+}
+
+.booking-action {
+    float: left;
+    width: auto;
+    padding: 5px;
+    margin-bottom: 10px;
+}
+
+.booking-action .booking-status {
+    float: left;
+    position: relative;
+    cursor: pointer;
+    padding: 3px 3px;
+}
+
+.section-content .card-info{
+    display: inline-block;
+    width: 100%;
+}
+
+.account-section .border-content{
+    border-radius: 4px;
+    border: 1px solid #0088cc;
+    background:  #F4F4F4;
+    text-align: center;
+    display: inline-block;
+}
+
+.account-section .border-content .how-work-part{
+    display: inline-block;
+}
+
+.account-section .border-content .work-icon{
+    display: inline-block;
+    margin: 5px;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    text-align: center;
+    position: relative;
+    z-index: 1;
+    color: #0088cc;
+    font-size: 20px;
+    line-height: 35px;
+    border: 2px solid #0088cc;
+}
+
+.btn-section .btn-profile{
+    width: 20%;
+}
+
+.panel-actions .btn-action{
+    float: left !important;
+    width: 80px !important;
+    color: #3b3b3b !important;
+    cursor: pointer !important;
+    padding: 0px !important;
+    background: transparent !important;
+}
+
+.panel-actions .btn-action:hover {
+    color: #0088cc !important;
+    background: transparent !important;
+}
+
+.panel-actions .selected {
+    color: #0088cc !important;
+}
+
+.table > thead > tr > th {
+    color: black !important;
+}
+
+.table > tbody > tr > td {
+    vertical-align: middle !important;
+}
+
+#fnBookStyle {
+    padding: 0px 10px !important;
+    height: 28px !important;
+    width: 120px !important;
+}
+
+.filter_box {
+    margin-top: -38px !important;
+    margin-right: 20px !important;
+}
+
+/* start cleaner dialog */
+.modal-body .panel-group {
+    margin-bottom: 5px;
+}
+
+.modal-body .panel-default {
+    border: 1px solid #ddd !important;
+}
+
+.modal-body .panel-title {
+    width: 100%;
+    height: auto;
+    display: inline-block;
+    vertical-align: middle;
+    padding-top: 6px;
+    padding-bottom: 6px;
+}
+
+.panel-group .panel-title .star-avatar {
+    display: block;
+}
+
+.panel-group .cleaner-img {
+    width: 70px !important;
+}
+
+.panel-group .cleaner-name {
+    width: 100%;
+    font-size: 13px;
+    line-height: 25px !important;
+}
+
+.panel-group .cleaner-ranking {
+    display: block;
+    font-size: 13px;
+    line-height: 25px !important;
+}
+
+.panel-group .ranking-divide {
+    font-size: 13px;
+    line-height: 25px !important;
+}
+
+.panel-group .cleaner-detail {
+    font-size: 13px;
+}
+
+.panel-group .view-operate {
+    cursor: pointer;
+    text-decoration: underline;
+    font-size: 12px;
+}
+
+.panel-group .cleaner-profile {
+    width: 100%;
+    height: auto;
+    display: inline-block;
+}
+
+.panel-group .cleaner-profile span{
+    font-size: 12px;
+}
+
+.panel-group .cleaner-profile .cleaner-back-check {
+    display: block;
+}
+
+.panel-group .pick-cleaner {
+    width: 60%;
+}
+
+.fa-check {
+    font-size: 26px;
+    color: #0088cc;
+    margin-top: 5px;
+}
+
+.cleaner-back-check .fa-times {
+    font-size: 26px;
+    color: red;
+    margin-top: 5px;
+}
+
+.comment {
+    margin: 15px;
+    background-color: #e4effc;
+    padding: 10px;
+    color: #92ba9e;
+    margin-bottom: 40px !important;
+}
+
+/* end cleaner dialog */
+
+.upcoming_book {
+    background-color: #47a447 !important;
+    border-radius: 28px !important;
+    color: white !important;
+}
+
+.previous_book {
+    background-color: #d2322d !important;
+    border-radius: 28px !important;
+    color: white !important;
+}
+
+/* Widget - Simple Card List */
+ul.simple-card-list {
+    list-style: none;
+    padding: 0;
+    float: right;
+}
+
+ul.simple-card-list li {
+    padding: 6px 6px;
+    margin: 0px 5px;
+    -webkit-border-radius: 15px;
+    border-radius: 15px;
+    float: left;
+    max-width: 130px !important;
+}
+
+ul.simple-card-list li h3 {
+    font-size: 2.6rem;
+    font-weight: 600;
+    margin: 0;
+}
+
+ul.simple-card-list li p {
+    margin: 0;
+    opacity: .9;
+    color: white;
+}
+
+.simple-card-list li.primary {
+    background: #CCC;
+    color: #FFF;
+}
+
+.simple-card-list li.success {
+    background: #47a447;
+    color: #FFF;
+}
+
+.simple-card-list li.warning {
+    background: #ed9c28;
+    color: #FFF;
+}
+
+.simple-card-list li.danger {
+    background: #d2322d;
+    color: #FFF;
+}
+
+.simple-card-list li.info {
+    background: #5bc0de;
+    color: #FFF;
+}
+
+.simple-card-list li.dark {
+    background: #171717;
+    color: #FFF;
+}
+
+table tr td > a.booking {
+    color: white !important;
+    cursor: inherit !important;
+    text-decoration: none !important;
+}
+
+#detailDialog strong {
+    color: #000000 !important;
+}
+
+.text-comment {
+    color: #8a8a8a !important;
+}
+
+.mailbox .content-with-menu-container {
+    background: #FFF;
+}
+.mailbox .mailbox-bullets .ball {
+    border: 5px solid red;
+    border-radius: 100px;
+    display: block;
+    float: right;
+    margin-top: 6px;
+}
+.mailbox .mailbox-bullets .ball.pink {
+    border-color: #EA4C89;
+}
+.mailbox .mailbox-bullets .ball.green {
+    border-color: #9AE14F;
+}
+.mailbox .mailbox-bullets .ball.blue {
+    border-color: #1BC3E1;
+}
+.mailbox .mailbox-bullets .ball.orange {
+    border-color: #E2A917;
+}
+
+.mailbox .mailbox-folder {
+    height: auto !important;
+    padding: 0 0 40px;
+}
+
+/* mailbox - main header */
+.mailbox .mailbox-folder .mailbox-header {
+    padding: 38px 40px 43px;
+}
+@media only screen and (max-width: 767px) {
+    .mailbox .mailbox-folder .mailbox-header {
+        padding: 20px;
+    }
+}
+@media only screen and (max-width: 767px) {
+    .mailbox .mailbox-folder .mailbox-header .mailbox-title {
+        margin-bottom: 10px !important;
+    }
+}
+.mailbox .mailbox-folder .mailbox-header .search {
+    float: right;
+    margin-top: 3px;
+    max-width: 100px;
+}
+.mailbox .mailbox-folder .mailbox-header .search input[type="text"] {
+    -webkit-transition-property: width, margin;
+    -moz-transition-property: width, margin;
+    transition-property: width, margin;
+    -webkit-transition-duration: 0.3s;
+    -moz-transition-duration: 0.3s;
+    transition-duration: 0.3s;
+    -webkit-transition-timing-function: cubic-bezier(0.05, 0.91, 0.25, 0.99);
+    -moz-transition-timing-function: cubic-bezier(0.05, 0.91, 0.25, 0.99);
+    transition-timing-function: cubic-bezier(0.05, 0.91, 0.25, 0.99);
+}
+.mailbox .mailbox-folder .mailbox-header .search input[type="text"]:focus {
+    margin-left: -150%;
+    width: 250%;
+}
+@media only screen and (max-width: 767px) {
+    .mailbox .mailbox-folder .mailbox-header .search input[type="text"]:focus {
+        margin-left: 0;
+        width: 100%;
+    }
+}
+@media only screen and (max-width: 767px) {
+    .mailbox .mailbox-folder .mailbox-header .search {
+        max-width: none;
+    }
+}
+
+/* mailbox - actions */
+.mailbox .mailbox-actions {
+    border-top: 1px solid #EFEFEF;
+    padding-left: 40px;
+    padding-right: 40px;
+}
+@media only screen and (max-width: 767px) {
+    .mailbox .mailbox-actions {
+        padding-left: 20px;
+        padding-right: 20px;
+        text-align: center;
+    }
+}
+.mailbox .mailbox-actions ul a.item-action {
+    background: #FFF;
+    border-radius: 100px;
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.2);
+    color: #B4BBC1;
+    display: inline-block;
+    font-size: 1.4rem;
+    height: 30px;
+    line-height: 3rem;
+    position: relative;
+    width: 30px;
+    text-align: center;
+    -webkit-transition-property: color;
+    -moz-transition-property: color;
+    transition-property: color;
+    -webkit-transition-duration: 0.3s;
+    -moz-transition-duration: 0.3s;
+    transition-duration: 0.3s;
+    -webkit-transition-timing-function: cubic-bezier(0.2, 0.6, 0.25, 1);
+    -moz-transition-timing-function: cubic-bezier(0.2, 0.6, 0.25, 1);
+    transition-timing-function: cubic-bezier(0.2, 0.6, 0.25, 1);
+    -webkit-transition-delay: 0.1s;
+    -moz-transition-delay: 0.1s;
+    transition-delay: 0.1s;
+}
+.mailbox .mailbox-actions ul a.item-action:hover {
+    color: #57636C;
+    text-decoration: none;
+}
+.mailbox .mailbox-actions ul a.item-action.text-primary:hover {
+    color: #b3b3b3 !important;
+}
+.mailbox .mailbox-actions ul a.item-action.text-success:hover {
+    color: #388038 !important;
+}
+.mailbox .mailbox-actions ul a.item-action.text-warning:hover {
+    color: #d18211 !important;
+}
+.mailbox .mailbox-actions ul a.item-action.text-danger:hover {
+    color: #a82824 !important;
+}
+.mailbox .mailbox-actions ul a.item-action.text-info:hover {
+    color: #31b0d5 !important;
+}
+.mailbox .mailbox-actions ul a.item-action.text-dark:hover {
+    color: black !important;
+}
+
+/* mailbox - mail list */
+.mailbox .mailbox-email-list {
+    border-top: 1px solid #f7f7f7;
+    font-size: 1.5rem;
+    font-weight: 300;
+}
+@media only screen and (max-width: 767px) {
+    .mailbox .mailbox-email-list {
+        position: static !important;
+    }
+}
+.mailbox .mailbox-email-list li {
+    border-bottom: 1px solid #f7f7f7;
+    height: 50px;
+    line-height: 50px;
+    padding: 0 40px;
+    position: relative;
+}
+@media only screen and (max-width: 767px) {
+    .mailbox .mailbox-email-list li {
+        height: 75px;
+        padding: 0 20px;
+    }
+}
+.mailbox .mailbox-email-list li a {
+    color: #777;
+}
+.mailbox .mailbox-email-list li:hover {
+    background: #FAFAFA;
+}
+.mailbox .mailbox-email-list li.unread a {
+    color: #555;
+    font-weight: 500;
+}
+.mailbox .mailbox-email-list li.active {
+    background: #CCC;
+}
+.mailbox .mailbox-email-list li.active a {
+    color: #FFF;
+}
+.mailbox .mailbox-email-list .mail-label {
+    border: 4px solid transparent;
+    border-radius: 10px;
+    display: inline-block;
+    left: 16px;
+    position: absolute;
+    top: 21px;
+}
+@media only screen and (max-width: 767px) {
+    .mailbox .mailbox-email-list .mail-label {
+        border-radius: 0;
+        border-width: 1px;
+        bottom: 0;
+        left: 0;
+        top: 0;
+    }
+}
+.mailbox .mailbox-email-list .col-sender {
+    float: left;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    width: 250px;
+    white-space: nowrap;
+}
+@media only screen and (max-width: 767px) {
+    .mailbox .mailbox-email-list .col-sender {
+        width: 100%;
+    }
+}
+.mailbox .mailbox-email-list .col-sender p {
+    left: 90px;
+    overflow: hidden;
+    position: absolute;
+    right: 0;
+    text-overflow: ellipsis;
+    top: 0;
+    white-space: nowrap;
+}
+@media only screen and (max-width: 767px) {
+    .mailbox .mailbox-email-list .col-sender p {
+        left: 80px;
+    }
+}
+.mailbox .mailbox-email-list .col-mail {
+    bottom: 0;
+    left: 290px;
+    position: absolute;
+    right: 40px;
+    top: 0;
+}
+@media only screen and (max-width: 767px) {
+    .mailbox .mailbox-email-list .col-mail {
+        left: 60px;
+        right: 20px;
+    }
+}
+.mailbox .mailbox-email-list .col-mail .mail-content,
+.mailbox .mailbox-email-list .col-mail .mail-date,
+.mailbox .mailbox-email-list .col-mail .mail-attachment {
+    position: absolute;
+    top: 0;
+}
+.mailbox .mailbox-email-list .col-mail .mail-content {
+    left: 0;
+    right: 140px;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+@media only screen and (max-width: 767px) {
+    .mailbox .mailbox-email-list .col-mail .mail-content {
+        right: 0;
+        top: 25px;
+    }
+}
+.mailbox .mailbox-email-list .col-mail .mail-attachment {
+    color: #BBB;
+    right: 100px;
+    line-height: 50px;
+}
+@media only screen and (max-width: 767px) {
+    .mailbox .mailbox-email-list .col-mail .mail-attachment {
+        font-size: 1.1rem;
+        line-height: 1.4rem;
+        right: 55px;
+        top: 6px;
+    }
+}
+.mailbox .mailbox-email-list .col-mail .mail-date {
+    padding-left: 30px;
+    right: 0;
+    width: 150px;
+}
+@media only screen and (max-width: 767px) {
+    .mailbox .mailbox-email-list .col-mail .mail-date {
+        font-size: 1rem;
+        line-height: 1.4rem;
+        padding-left: 0;
+        text-align: right;
+        top: 5px;
+        width: 130px;
+    }
+}
+
+/* Mailbox Mail List - Unstyle nano for non fixed layouts and responsive */
+html.scroll .mailbox .mailbox-email-list .nano,
+html.boxed .mailbox .mailbox-email-list .nano {
+    position: static;
+    height: auto;
+    overflow: visible;
+    width: auto;
+}
+html.scroll .mailbox .mailbox-email-list .nano .nano-content,
+html.boxed .mailbox .mailbox-email-list .nano .nano-content {
+    position: static;
+    overflow: visible;
+}
+
+@media only screen and (max-width: 767px) {
+    .mailbox .mailbox-email-list .nano {
+        position: static;
+        height: auto;
+        overflow: visible;
+        width: auto;
+    }
+    .mailbox .mailbox-email-list .nano .nano-content {
+        position: static;
+        overflow: visible;
+    }
+}
+/* Mailbox Mail List + Fixed Layout */
+@media only screen and (min-width: 768px) {
+    html.fixed .mailbox .mailbox-email-list {
+        bottom: 0;
+        left: 0;
+        position: absolute;
+        right: 0;
+        overflow: hidden;
+        top: 191px;
+    }
+}
+/* Mailbox - Email */
+.mailbox .mailbox-email {
+    background: #FAFAFA;
+}
+.mailbox .mailbox-email .mailbox-email-header {
+    background: #FFF;
+    box-shadow: 0 0 3px 0 rgba(0, 0, 0, 0.2);
+    margin: -40px -40px 0 -40px;
+    padding: 30px;
+}
+@media only screen and (max-width: 767px) {
+    .mailbox .mailbox-email .mailbox-email-header {
+        margin-left: -15px;
+        margin-right: -15px;
+    }
+}
+.mailbox .mailbox-email .mailbox-close-mail {
+    color: #CCC;
+    cursor: pointer;
+    font-weight: 300;
+    float: left;
+}
+.mailbox .mailbox-email .mailbox-close-mail:hover {
+    color: #d9d9d9;
+}
+.mailbox .mailbox-email .mailbox-close-mail, .mailbox .mailbox-email .mailbox-close-mail:focus {
+    text-decoration: none;
+}
+.mailbox .mailbox-email .panel .panel-heading {
+    background: #FFF;
+    border-bottom-color: #EFEFEF;
+}
+.mailbox .mailbox-email .panel .panel-heading .panel-actions {
+    top: 17px;
+}
+.mailbox .mailbox-email .panel .panel-heading .panel-actions a:hover {
+    background: #FFF;
+    color: #CCC;
+}
+.mailbox .mailbox-email .panel .panel-footer {
+    background: #FFF;
+    border-top-color: #EFEFEF;
+    color: #BBB;
+}
+
+/* Mailbox - Showing Menu Toggle */
+@media only screen and (min-width: 768px) and (max-width: 1365px) {
+    .mailbox .mailbox-folder .mailbox-header .mailbox-title {
+        position: relative;
+        top: 28px;
+    }
+
+    .mailbox .mailbox-email .mailbox-email-header {
+        padding-top: 80px;
+    }
+
+    html.inner-menu-opened .mailbox .mailbox-folder .mailbox-header .mailbox-title {
+        position: static;
+    }
+    html.inner-menu-opened .mailbox .mailbox-email .mailbox-email-header {
+        padding-top: 30px;
+    }
+}
+/* Mailbox Compose */
+.mailbox-compose {
+    margin: -20px -40px 0 -40px;
+    padding: 0 15px;
+}
+.mailbox-compose .compose {
+    margin: 0 40px;
+}
+.mailbox-compose .compose .note-editable {
+    min-height: 250px;
+}
+.mailbox-compose .compose .note-editor,
+.mailbox-compose .compose .note-toolbar {
+    border: none;
+}
+.mailbox-compose .compose .note-resizebar {
+    display: none;
+}
+
+.m-none {
+    line-height: 50px !important;
+}
+
+@media only screen and (max-width: 767px) {
+    .mailbox-compose {
+        margin: -20px -15px 0 -15px;
+    }
+    .mailbox-compose .compose {
+        margin-left: 5px;
+        margin-right: 5px;
+    }
+}
+/* dark */
+html.dark .mailbox .mailbox-email,
+html.dark .mailbox .content-with-menu-container {
+    background: #1d2127;
+}
+html.dark .mailbox .mailbox-folder .mailbox-header .input-search .btn-default {
+    background: transparent;
+}
+html.dark .mailbox .mailbox-actions {
+    border-top-color: #282d36;
+}
+html.dark .mailbox .mailbox-actions ul a.item-action {
+    background: #2e353e;
+}
+html.dark .mailbox .mailbox-email-list {
+    border-top-color: #282d36;
+}
+html.dark .mailbox .mailbox-email-list li {
+    border-bottom-color: #242830;
+}
+html.dark .mailbox .mailbox-email-list li:hover {
+    background: #161a1e;
+}
+html.dark .mailbox .mailbox-email-list li a {
+    color: #808697;
+}
+html.dark .mailbox .mailbox-email-list li.unread a {
+    color: #9ca1ae;
+}
+html.dark .mailbox .mailbox-email .mailbox-email-header {
+    background: #21262d;
+}
+html.dark .mailbox .mailbox-email .panel .panel-heading,
+html.dark .mailbox .mailbox-email .panel .panel-footer {
+    background-color: #282d36;
+    border-color: #21262d;
+    color: #808697;
+}
+html.dark .mailbox .mailbox-email .panel .panel-heading .panel-title,
+html.dark .mailbox .mailbox-email .panel .panel-footer .panel-title {
+    color: #808697;
+}
+html.dark .mailbox .mailbox-email .panel .panel-heading .panel-actions a:hover {
+    background: #1d2127;
+}
+html.dark .mailbox .mailbox-compose .note-editor .note-toolbar,
+html.dark .mailbox .mailbox-compose .note-editor .note-statusbar,
+html.dark .mailbox .mailbox-compose .note-editor .note-editable {
+    background: #1d2127;
+}
+html.dark .mailbox .mailbox-compose .note-editor .note-editable {
+    color: #808697;
+}
+
+.paging_simple_numbers span {
+    margin-left: 10px;
+    margin-right: 10px;
+    
+}
+.paging_simple_numbers span a{
+    margin-left: 10px;
+    margin-right: 10px;
+    cursor: pointer;
+}

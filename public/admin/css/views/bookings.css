@@ -1,0 +1,80 @@
+
+td, th {
+    text-align: center;
+    vertical-align: middle !important;
+}
+
+
+.modal-table {
+    background: transparent;
+    padding: 0;
+    text-align: left;
+    max-width: 1000px;
+    margin: 40px auto;
+    position: relative;
+}
+
+/* calendar*/
+.external-event {
+    text-align: center !important;
+}
+
+ul.simple-card-list {
+    float: right;
+}
+
+ul.simple-card-list li {
+    padding: 6px 6px;
+    margin: 0px 5px;
+    -webkit-border-radius: 15px;
+    border-radius: 15px;
+    float: left;
+    max-width: 130px !important;
+}
+
+table tr td.old {
+    color: #ccc !important;
+}
+
+.upcoming_book {
+    background-color: #47a447 !important;
+    border-radius: 28px !important;
+    color: white !important;
+}
+
+.previous_book {
+    background-color: #d2322d !important;
+    border-radius: 28px !important;
+    color: white !important;
+}
+
+table tr td.day:hover {
+    background-color: white !important;
+    color: #333 !important;
+}
+
+table tr td.upcoming_book:hover {
+    background-color:  #47a447 !important;
+    color: white !important;
+}
+
+table tr td.previous_book:hover {
+    background-color:  #d2322d !important;
+    color: white !important;
+}
+
+table tr td > a.booking {
+    color: white !important;
+    cursor: inherit !important;
+    text-decoration: none !important;
+}
+
+.modal-body .panel-heading {
+    padding: 0px !important;
+}
+
+.img-user {
+    width: 100px;
+    height: 100px;
+    border-radius: 50px;
+}

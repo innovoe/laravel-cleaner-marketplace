@@ -1,0 +1,73 @@
+
+.sample-item {
+    width: 200px !important;
+    height: 200px !important;
+}
+
+.sample-item .sample-item-image {
+    width: 200px !important;
+    height: 200px !important;
+}
+
+.sample-item-container {
+    max-width: 1050px;
+}
+
+#feature-box {
+    max-width: 1050px;
+}
+
+.static_background {
+    background: url('../../img/slides/main_bg.jpg');
+    width: 100%;
+    height: 100%;
+}
+
+.side-left {
+    width: 200px;
+    height: 150px;
+    margin-top: 100px;
+    margin-left: -25px;
+    float: left;
+}
+
+.side-right {
+    width: 200px;
+    height: 150px;
+    margin-top: 100px;
+    margin-right: -25px;
+    float: right;
+}
+
+.service_option {
+    min-width: 220px !important;
+    text-align: center;
+}
+
+
+/* Responsive */
+@media (min-width: 992px) {
+    .service_type {
+        margin-top: -250px !important;
+    }
+}
+
+@media (min-width: 767px) and (max-width: 991px) {
+    .service_type {
+        margin-top: -160px !important;
+    }
+}
+
+@media (max-width: 767px) {
+    .service_type {
+        margin-top: 0px !important;
+    }
+
+    #header{
+        margin-top: -50px !important;
+        margin-bottom: -50px !important;
+    }
+}
+
+
+

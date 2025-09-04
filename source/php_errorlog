@@ -1,0 +1,28 @@
+[14-Sep-2020 17:59:02 UTC] PHP Fatal error:  Uncaught ErrorException: proc_open(): fork failed - Resource temporarily unavailable in /home/kellbell/public_html/source/vendor/symfony/console/Terminal.php:164
+Stack trace:
+#0 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'proc_open(): fo...', '/home/kellbell/...', 164, Array)
+#1 /home/kellbell/public_html/source/vendor/symfony/console/Terminal.php(164): proc_open('stty -a | grep ...', Array, NULL, NULL, NULL, Array)
+#2 /home/kellbell/public_html/source/vendor/symfony/console/Terminal.php(145): Symfony\Component\Console\Terminal::readFromProcess('stty -a | grep ...')
+#3 /home/kellbell/public_html/source/vendor/symfony/console/Terminal.php(109): Symfony\Component\Console\Terminal::getSttyColumns()
+#4 /home/kellbell/public_html/source/vendor/symfony/console/Terminal.php(92): Symfony\Component\Console\Terminal::initDimensionsUsingStty()
+#5 /home/kellbell/public_html/source/vendor/symfony/console/Terminal.php(33): Symfony\Component\Console\Terminal::initDimensions()
+#6 /h in /home/kellbell/public_html/source/vendor/symfony/console/Terminal.php on line 164
+[15-Sep-2020 23:17:01 UTC] PHP Fatal error:  Uncaught ErrorException: proc_open(): fork failed - Resource temporarily unavailable in /home/kellbell/public_html/source/vendor/symfony/console/Terminal.php:164
+Stack trace:
+#0 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'proc_open(): fo...', '/home/kellbell/...', 164, Array)
+#1 /home/kellbell/public_html/source/vendor/symfony/console/Terminal.php(164): proc_open('stty -a | grep ...', Array, NULL, NULL, NULL, Array)
+#2 /home/kellbell/public_html/source/vendor/symfony/console/Terminal.php(145): Symfony\Component\Console\Terminal::readFromProcess('stty -a | grep ...')
+#3 /home/kellbell/public_html/source/vendor/symfony/console/Terminal.php(109): Symfony\Component\Console\Terminal::getSttyColumns()
+#4 /home/kellbell/public_html/source/vendor/symfony/console/Terminal.php(92): Symfony\Component\Console\Terminal::initDimensionsUsingStty()
+#5 /home/kellbell/public_html/source/vendor/symfony/console/Terminal.php(33): Symfony\Component\Console\Terminal::initDimensions()
+#6 /h in /home/kellbell/public_html/source/vendor/symfony/console/Terminal.php on line 164
+[03-Dec-2020 10:21:01 UTC] PHP Fatal error:  Uncaught ErrorException: proc_open(): fork failed - Resource temporarily unavailable in /home/kellbell/public_html/source/vendor/symfony/console/Terminal.php:169
+Stack trace:
+#0 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'proc_open(): fo...', '/home/kellbell/...', 169, Array)
+#1 /home/kellbell/public_html/source/vendor/symfony/console/Terminal.php(169): proc_open('stty -a | grep ...', Array, NULL, NULL, NULL, Array)
+#2 /home/kellbell/public_html/source/vendor/symfony/console/Terminal.php(150): Symfony\Component\Console\Terminal::readFromProcess('stty -a | grep ...')
+#3 /home/kellbell/public_html/source/vendor/symfony/console/Terminal.php(114): Symfony\Component\Console\Terminal::getSttyColumns()
+#4 /home/kellbell/public_html/source/vendor/symfony/console/Terminal.php(97): Symfony\Component\Console\Terminal::initDimensionsUsingStty()
+#5 /home/kellbell/public_html/source/vendor/symfony/console/Terminal.php(33): Symfony\Component\Console\Terminal::initDimensions()
+#6 /h in /home/kellbell/public_html/source/vendor/symfony/console/Terminal.php on line 169
+[29-May-2024 06:16:01 UTC] PHP Fatal error:  Cannot declare class App\Console\Commands\ChargeRepeatTimeBooking, because the name is already in use in /home/customer/www/kellbell.co.uk/public_html/source/app/Console/Commands/ChargeOneTimeBooking.php on line 14

@@ -1,0 +1,44 @@
+.service-enable{
+    color: #0088cc;
+}
+
+.service-disable{
+    color: #e36159;
+}
+
+.upload-image {
+    display: inline-block;
+}
+
+.upload-image .btn-upload{
+    color: #0088cc;
+    cursor: pointer;
+}
+
+.upload-image .remove-img{
+    cursor: pointer;
+    position: absolute;
+    color: #e36159;
+}
+
+.table > tbody > tr > td {
+    vertical-align: middle !important;
+}
+
+td, th {
+    font-size: 13px !important;
+}
+
+.panel-close-action {
+    position: absolute !important;
+    right: 1px !important;
+    top: -2px !important;
+}
+
+.panel-close-action a{
+    color: white !important;
+}
+
+.panel-body h4{
+    color: black !important;
+}

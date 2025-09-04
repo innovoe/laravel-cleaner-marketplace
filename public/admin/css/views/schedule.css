@@ -1,0 +1,31 @@
+
+.tab-content h4 {
+    color: #000000 !important;
+}
+
+.day-row {
+    border: 1px solid #ccc;
+    padding: 10px;
+    margin-bottom: 10px !important;
+    vertical-align: middle;
+}
+
+.day-row .title{
+    color: #000000;
+    font-size: 16px;
+    margin-top: 5px;
+}
+
+td.disabled {
+    color: #ccc !important;
+}
+
+td.day {
+    color: #000000 ;
+}
+
+th.datepicker-switch {
+    font-family: bold;
+    font-size: 16px !important;
+    color: #000000 !important;
+}
